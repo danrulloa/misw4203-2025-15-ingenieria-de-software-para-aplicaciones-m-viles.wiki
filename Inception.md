@@ -1,4 +1,3 @@
-# Inception
 ## Planning
 Descripción del backlog de producto, puntos de las historias de usuario, listado de tareas
 |#|Nombre|Deecripción|Criterios de Acetación|Tareas|Estimación Tiempo|Estimación Puntos HU|
