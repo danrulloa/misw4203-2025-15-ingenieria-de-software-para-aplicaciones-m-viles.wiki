@@ -1,4 +1,5 @@
 # Acuerdos y Contrato de Equipo
+[Acuerdos de Equipo - Mobile.pdf](https://github.com/user-attachments/files/22734581/Acuerdos.de.Equipo.-.Mobile.pdf)
 
 ## Integrantes
 - **Daniel Ricardo Ulloa** — d.ulloa@uniandes.edu.co  
