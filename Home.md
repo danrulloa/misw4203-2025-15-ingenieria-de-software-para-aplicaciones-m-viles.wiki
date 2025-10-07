@@ -1,7 +1,7 @@
 ## Propósito del proyecto
 Construir una **aplicación móvil Android (Kotlin)** que consume un **API REST** y se desarrolla en **iteraciones cortas** con enfoque en calidad, colaboración y entrega continua. El alcance del MVP y los incrementos se definen por iteración, priorizando valor de negocio y aprendizaje.
 
-## 👥 Equipo
+## Equipo
 | Rol principal | Nombre | Contacto |
 |---|---|---|
 | Scrum Master / Mobile Dev | Daniel Ricardo Ulloa | d.ulloa@uniandes.edu.co |
@@ -9,7 +9,6 @@ Construir una **aplicación móvil Android (Kotlin)** que consume un **API REST*
 | Arquitectura / Mobile Dev | Frans Taboada | f.taboada@uniandes.edu.co |
 | Backend / Mobile Dev | Nicolás Infante | n.infanter@uniandes.edu.co |
 
-> Trabajamos como **equipo full-stack móvil**, colaborando cruzadamente según la prioridad del Sprint.
 
 ## Forma de trabajo
 - **Seguimiento**: Backlog y estados **actualizados en tiempo real**. Sync por **Slack los miércoles** para coordinar el resto de la semana.  
