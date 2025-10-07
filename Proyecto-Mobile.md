@@ -1,5 +1,3 @@
-# Proyecto Mobile
-
 ## Propósito del proyecto
 Construir una **aplicación móvil Android (Kotlin)** que consume un **API REST** y se desarrolla en **iteraciones cortas** con enfoque en calidad, colaboración y entrega continua. El alcance del MVP y los incrementos se definen por iteración, priorizando valor de negocio y aprendizaje.
 
