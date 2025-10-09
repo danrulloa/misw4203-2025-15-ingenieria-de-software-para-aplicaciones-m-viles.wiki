@@ -12,6 +12,10 @@ Descripción del backlog de producto, puntos de las historias de usuario, listad
 |HU15|Agregar un álbum a un artista|Como coleccionista quiero agregar un álbum a un artista para actualizar su información|||||
 
 ## Diseño de UI
+
+
+https://github.com/user-attachments/assets/b4e55fab-200c-4fee-bd4e-de5b95a90aa7
+
 ## Seguimiento
 ### Reunión Lunes 6 de Octubre
 https://github.com/user-attachments/assets/51d89c0b-0cea-46f6-bf9c-a29371544706
