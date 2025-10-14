@@ -1,15 +1,15 @@
 ## Planning
 Descripción del backlog de producto, puntos de las historias de usuario, listado de tareas
-|#|Nombre|Deecripción|Criterios de Acetación|Tareas|Estimación Tiempo|Estimación Puntos HU|
-|-|-|-|-|-|-|-|
-|HU01|Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan|||||
-|HU02|Consultar la información detallada de un álbum|Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él|||||
-|HU03|Consultar el listado de artistas|Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan|||||
-|HU04|Consultar la información detallada de un artista|Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él|||||
-|HU05|Consultar listado de coleccionistas|Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese|||||
-|HU06|Consultar la información detallada de coleccionista|Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales|||||
-|HU09|Comentar un álbum|Como coleccionista quiero comentar un álbum para dar a conocer mi opinión|||||
-|HU15|Agregar un álbum a un artista|Como coleccionista quiero agregar un álbum a un artista para actualizar su información|||||
+|#|Nombre|Deecripción|Estimación Puntos HU|
+|-|-|-|-|
+|HU01|Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan|5|
+|HU02|Consultar la información detallada de un álbum|Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él|5|
+|HU03|Consultar el listado de artistas|Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan|5|
+|HU04|Consultar la información detallada de un artista|Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él|5|
+|HU05|Consultar listado de coleccionistas|Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese|5|
+|HU06|Consultar la información detallada de coleccionista|Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales|5|
+|HU09|Comentar un álbum|Como coleccionista quiero comentar un álbum para dar a conocer mi opinión|3|
+|HU15|Agregar un álbum a un artista|Como coleccionista quiero agregar un álbum a un artista para actualizar su información|5|
 
 ## Diseño de UI
 
@@ -21,6 +21,9 @@ Puede explorar el diseño en detalle en el siguiente link de Figma: https://www.
 ## Seguimiento
 ### Reunión Lunes 6 de Octubre
 https://github.com/user-attachments/assets/51d89c0b-0cea-46f6-bf9c-a29371544706
+
+### Reunión Lunes 13 de Octubre
+https://github.com/user-attachments/assets/2dab8bc4-076a-4d75-b505-11b45d782798
 
 
 
