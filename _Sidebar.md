@@ -11,6 +11,32 @@
 > 1.5. [Principios de Equipo](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki#principios-de-equipo)
 
 2. [Contrato de Equipo](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Contrato-de-Equipo)
+
+> 2.1. [Acuerdos y Contrato de Equipo](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Contrato-de-Equipo#acuerdos-y-contrato-de-equipo)
+
+> 2.2. [Integrantes](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Contrato-de-Equipo#integrantes)
+
+> 2.3. [Seguimiento](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Contrato-de-Equipo#1-seguimiento)
+
+> 2.4. [Roles](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Contrato-de-Equipo#1-seguimiento)
+
+> 2.5. [Comunicación y colaboración](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Contrato-de-Equipo#1-seguimiento)
+
+> 2.6. [Etica y Aprendizaje](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Contrato-de-Equipo#4-%C3%A9tica-y-aprendizaje)
+
+
+> 2.7. [Calidad de Trabajo](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Contrato-de-Equipo#5-calidad-de-trabajo)
+> 2.8. [Toma de Decisiones](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Contrato-de-Equipo#6-toma-de-decisiones)
+
+
+> 2.9. [División de Trabajo](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Contrato-de-Equipo#6-toma-de-decisiones)
+
+> 2.10. [Reunión Semanal](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Contrato-de-Equipo#8-reuni%C3%B3n-semanal)
+
+> 2.11. [Manejo de Ramas](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Contrato-de-Equipo#9-branch-management)
+
+
+
 3. [Inception](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Inception)
 3. [Iteracion 1](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1)
 3. [Iteracion 2](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-2)
