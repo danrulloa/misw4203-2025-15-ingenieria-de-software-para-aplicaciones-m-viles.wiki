@@ -33,7 +33,12 @@
 - TNT (Técnicas, Niveles y Tipos)
 - Distribución de Esfuerzo
 ## Artefactos de Pruebas
-## Documentos de Arquitectura
+## Arquitectura
+### Modelo de Contexto
+### Modelo de Datos
+### Modelo de Componentes
+### Modelo de Dominio
+
 ## Diseño
 ### Protitopo
 ## -->[Link al Prototipo en Figma](https://www.figma.com/design/yzCLyTvHnWCQbdrf6LGhtH/Vinilos?node-id=7-1827&t=bngfYY70R2j1EHYr-1)<--
