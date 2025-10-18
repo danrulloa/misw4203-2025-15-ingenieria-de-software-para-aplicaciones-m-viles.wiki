@@ -38,6 +38,15 @@
   - Recursos Humanos
   - Recursos Computacionales
 - TNT (Técnicas, Niveles y Tipos)
+
+|Nivel|Tipo|Técnica|Objetivo|
+|--|--|--|--|
+||||||||
+||||||||
+||||||||
+||||||||
+||||||||
+
 - Distribución de Esfuerzo
 
 ## Artefactos de Pruebas
