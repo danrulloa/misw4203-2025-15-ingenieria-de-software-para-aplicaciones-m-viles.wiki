@@ -33,6 +33,7 @@ Estimación de las 8 Historias de Ususario seleccionadas como MVP o alcance mín
 
 |#|Nombre|Deecripción|Estimación Puntos HU|
 |-|-|-|-|
+|HU06|Consultar la información detallada de coleccionista|Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales|5|
 |HU09|Comentar un álbum|Como coleccionista quiero comentar un álbum para dar a conocer mi opinión|3|
 |HU15|Agregar un álbum a un artista|Como coleccionista quiero agregar un álbum a un artista para actualizar su información|5|
 
