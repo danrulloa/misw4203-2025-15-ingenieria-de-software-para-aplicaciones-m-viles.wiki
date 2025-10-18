@@ -72,7 +72,7 @@
 
 > 5.6. [Seguimiento](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-2#seguimiento)
 
-6. [Iteración 3]()
+6. [Iteración 3](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3)
 > 6.1. [Checklist Iteración]()
 
 > 6.2. [Estrategia de Pruebas]()
