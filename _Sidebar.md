@@ -60,17 +60,17 @@
 > 4.6. [Seguimiento](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1#seguimiento)
 
 5. [Iteracion 2](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-2)
-> 5.1. [Checklist Iteración]()
+> 5.1. [Checklist Iteración](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-2#checklist-iteraci%C3%B3n)
 
-> 5.2. [Estrategia de Pruebas]()
+> 5.2. [Estrategia de Pruebas](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-2#estrategia-de-pruebas)
 
-> 5.3. [Artefactos de Pruebas]()
+> 5.3. [Artefactos de Pruebas](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-2#artefactos-de-pruebas)
 
-> 5.4. [Documentos de Arquitectura]()
+> 5.4. [Documentos de Arquitectura](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-2#documentos-de-arquitectura)
 
-> 5.5. [Diseño]()
+> 5.5. [Diseño](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-2#dise%C3%B1o)
 
-> 5.6. [Seguimiento]()
+> 5.6. [Seguimiento](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-2#seguimiento)
 
 6. [Iteración 3]()
 > 6.1. [Checklist Iteración]()
