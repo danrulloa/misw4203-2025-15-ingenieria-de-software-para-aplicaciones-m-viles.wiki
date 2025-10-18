@@ -12,6 +12,25 @@
   - [ ] Código de la app con las historias de usuario seleccionadas por el equipo para la itertación
 - [ ] Retrospectiva
 ## Estrategia de Pruebas
+- Nombre de la Aplicación:
+- Versión:
+- Descripción: 
+#### Contexto de la Estrategia de Pruebas
+- Objetivos:
+
+|Objetivo N°|Desccripción|
+|--|--|
+|||
+|||
+|||
+|||
+|||
+- Duracion de la iteración de Pruebas
+- Presupuesto de Pruebas
+  - Recursos Humanos
+  - Recursos Computacionales
+- TNT (Técnicas, Niveles y Tipos)
+- Distribución de Esfuerzo
 ## Artefactos de Pruebas
 ## Documentos de Arquitectura
 ## Diseño
