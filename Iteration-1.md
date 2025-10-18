@@ -41,7 +41,7 @@
 - Distribución de Esfuerzo
 
 ## Artefactos de Pruebas
-## Documentos de Arquitectura
+## Arquitectura
 ### Modelo de Contexto
 ### Modelo de Datos
 ### Modelo de Componentes
