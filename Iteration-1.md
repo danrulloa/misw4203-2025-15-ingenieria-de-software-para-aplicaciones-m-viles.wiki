@@ -1,1 +1,32 @@
-# Iteration 1
+## Checklist Iteración
+- [ ] APL Listo para Instalar
+- Repositorios
+  - [ ] README
+  - [ ] Tablero
+  - [ ] Labels
+  - [ ] Milestones
+  - [ ] Issues
+  - [ ] Wiki
+  - [ ] GitFlow
+- Historias de Ususario Implementadas
+  - [ ] Diseño Arquitectónico
+  - [ ] Estrategia de Pruebas
+  - Artefactos de Pruebas
+    - [ ] Inventario
+    - [ ] Script
+    - [ ] Casos de PRueba
+    - [ ] Código de la app con las historias de usuario seleccionadas por el equipo para la itertación
+- [ ] Retrospectiva
+## Estrategia de Pruebas
+## Artefactos de Pruebas
+## Documentos de Arquitectura
+## Diseño
+### Protitopo
+## -->[Link al Prototipo en Figma](https://www.figma.com/design/yzCLyTvHnWCQbdrf6LGhtH/Vinilos?node-id=7-1827&t=bngfYY70R2j1EHYr-1)<--
+
+https://github.com/user-attachments/assets/b4e55fab-200c-4fee-bd4e-de5b95a90aa7
+
+## Seguimiento
+### Reunión 1
+
+### Reunión 2
