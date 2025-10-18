@@ -48,3 +48,5 @@ https://github.com/user-attachments/assets/b4e55fab-200c-4fee-bd4e-de5b95a90aa7
 ### Reunión 1
 
 ### Reunión 2
+
+## Retrospectiva
