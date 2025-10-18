@@ -24,6 +24,6 @@ https://github.com/user-attachments/assets/51d89c0b-0cea-46f6-bf9c-a29371544706
 ### Reunión Lunes 13 de Octubre
 https://github.com/user-attachments/assets/2dab8bc4-076a-4d75-b505-11b45d782798
 
-
+## Retrospectiva
 
 
