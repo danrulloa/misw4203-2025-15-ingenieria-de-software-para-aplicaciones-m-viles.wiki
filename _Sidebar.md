@@ -26,6 +26,7 @@
 
 
 > 2.7. [Calidad de Trabajo](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Contrato-de-Equipo#5-calidad-de-trabajo)
+
 > 2.8. [Toma de Decisiones](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Contrato-de-Equipo#6-toma-de-decisiones)
 
 
@@ -46,4 +47,40 @@
 > 3.3. [Seguimiento](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Inception#seguimiento)
 
 4. [Iteracion 1](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1)
+> 4.1. [Checklist Iteración](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1#checklist-iteraci%C3%B3n)
+
+> 4.2. [Estrategia de Pruebas](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1#estrategia-de-pruebas)
+
+> 4.3. [Artefactos de Pruebas](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1#artefactos-de-pruebas)
+
+> 4.4. [Documentos de Arquitectura](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1#documentos-de-arquitectura)
+
+> 4.5. [Diseño](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1#dise%C3%B1o)
+
+> 4.6. [Seguimiento](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1#seguimiento)
+
 5. [Iteracion 2](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-2)
+> 5.1. [Checklist Iteración]()
+
+> 5.2. [Estrategia de Pruebas]()
+
+> 5.3. [Artefactos de Pruebas]()
+
+> 5.4. [Documentos de Arquitectura]()
+
+> 5.5. [Diseño]()
+
+> 5.6. [Seguimiento]()
+
+6. [Iteración 3]()
+> 6.1. [Checklist Iteración]()
+
+> 6.2. [Estrategia de Pruebas]()
+
+> 6.3. [Artefactos de Pruebas]()
+
+> 6.4. [Documentos de Arquitectura]()
+
+> 6.5. [Diseño]()
+
+> 6.6. [Seguimiento]()
