@@ -84,3 +84,5 @@
 > 6.5. [Diseño](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#dise%C3%B1o)
 
 > 6.6. [Seguimiento](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#seguimiento)
+
+> 6.7 [Retrospectiva](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#retrospectiva)
