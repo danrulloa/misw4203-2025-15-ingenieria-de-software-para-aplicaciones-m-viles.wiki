@@ -1,6 +1,6 @@
 ## Checklist Iteración
 - [ ] APL Listo para Instalar
-- Repositorios
+- Repositorio
   - [ ] README
   - [ ] Tablero
   - [ ] Labels
@@ -9,6 +9,8 @@
   - [ ] Wiki
   - [ ] GitFlow
 - Historias de Ususario Implementadas
+  - [ ] HU01 - Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan
+  - [ ] HU03 - Consultar el listado de artistas|Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan
   - [ ] Diseño Arquitectónico
   - [ ] Estrategia de Pruebas
   - Artefactos de Pruebas
