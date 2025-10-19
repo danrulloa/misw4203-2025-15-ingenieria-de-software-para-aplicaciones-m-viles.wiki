@@ -52,4 +52,8 @@ https://github.com/user-attachments/assets/2dab8bc4-076a-4d75-b505-11b45d782798
 
 ## Retrospectiva
 
+### -->[Link a Board de Retrospective](https://miro.com/app/board/uXjVJ3sKcAk=/?share_link_id=961838549694)<--
 
+![Mobile - Inception - Retro](https://github.com/user-attachments/assets/b4ea02f7-edd3-4d0a-8be0-d0fc841f5c1e)
+
+https://github.com/user-attachments/assets/c5e1f4d3-6230-4252-95f6-b0e49a182503
