@@ -1,24 +1,3 @@
-## Checklist Iteración
-- [ ] APL Listo para Instalar
-- Repositorio
-  - [ ] README
-  - [ ] Tablero
-  - [ ] Labels
-  - [ ] Milestones
-  - [ ] Issues
-  - [ ] Wiki
-  - [ ] GitFlow
-- Historias de Ususario Implementadas
-  - [ ] HU01 - Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan
-  - [ ] HU03 - Consultar el listado de artistas|Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan
-  - [ ] Diseño Arquitectónico
-  - [ ] Estrategia de Pruebas
-  - Artefactos de Pruebas
-    - [ ] Inventario
-    - [ ] Script
-    - [ ] Casos de PRueba
-    - [ ] Código de la app con las historias de usuario seleccionadas por el equipo para la itertación
-- [ ] Retrospectiva
 ## Estrategia de Pruebas
 
 ### Aplicación Bajo Pruebas
@@ -65,6 +44,9 @@
 https://github.com/user-attachments/assets/b4e55fab-200c-4fee-bd4e-de5b95a90aa7
 
 ## Seguimiento
+
+### Plaeación
+
 ### Reunión 1
 
 ### Reunión 2
