@@ -45,9 +45,9 @@ https://github.com/user-attachments/assets/b4e55fab-200c-4fee-bd4e-de5b95a90aa7
 
 ## Seguimiento
 
-### Plaeación
+### Planeación y Reunión 1
 
-### Reunión 1
+https://github.com/user-attachments/assets/8f9cc6b4-96af-4440-8b35-e72cae3163f0
 
 ### Reunión 2
 
