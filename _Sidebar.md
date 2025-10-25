@@ -50,17 +50,17 @@
 
 4. [Iteracion 1](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1)
 
-> 4.1. [Estrategia de Pruebas](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1#estrategia-de-pruebas)
+> 4.1. [Estrategia de Pruebas](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1#1-estrategia-de-pruebas)
 
-> 4.2. [Artefactos de Pruebas](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1#artefactos-de-pruebas)
+> 4.2. [Artefactos de Pruebas](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1#3-artefactos-de-pruebas-entregables)
 
-> 4.3. [Documentos de Arquitectura](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1#documentos-de-arquitectura)
+> 4.3. [Documentos de Arquitectura](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1#12-arquitectura)
 
-> 4.4. [Diseño](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1#dise%C3%B1o)
+> 4.4. [Diseño](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1#4-dise%C3%B1o)
 
-> 4.5. [Seguimiento](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1#seguimiento)
+> 4.5. [Seguimiento](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1#5-seguimiento)
 
-> 4.6. [Retrospectiva](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1#retrospectiva)
+> 4.6. [Retrospectiva](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1#6-retrospectiva)
 
 5. [Iteracion 2](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-2)
 > 5.1. [Checklist Iteración](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-2#checklist-iteraci%C3%B3n)
