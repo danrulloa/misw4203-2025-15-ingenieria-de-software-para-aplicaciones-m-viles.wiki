@@ -35,6 +35,8 @@
 ### Modelo de Contexto
 ### Modelo de Datos
 ### Modelo de Componentes
+<img width="1733" height="783" alt="m_comp_it1" src="https://github.com/user-attachments/assets/7bdc4c67-4bec-416b-b019-861f6bdd0b52" />
+
 ### Modelo de Dominio
 
 ## Diseño
