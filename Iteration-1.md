@@ -79,11 +79,8 @@ Cada equipo debera tener instalado:
 ### 2.4 TNT (Técnicas, Niveles y Tipos)
 | Nivel | Tipo | Técnica | Historias/Áreas | Objetivo |
 |---|---|---|---|---|
-| **Unidad** | Funcional | *Classic unit tests* (JUnit, corutinas, ViewModel) | ViewModels HU01/HU03, Mappers | O4 |
-| **Integración** | Contrato/Servicio | **MockWebServer** para API, fakes de Repository | Repository + Service Adapter (álbumes, artistas) | O2, O4 |
-| **Sistema/UI** | E2E funcional | **Espresso** + *IdlingResources* + Page Object | Flujos de lista de álbumes y lista de artistas | O1, O2 |
-| **No funcional** | Usabilidad básica | Heurísticas, checklist UI | Consistencia visual de listas y estados | O1 |
-| **Regresión** | Funcional | Suite de humo (smoke) | Arranque app y navegación a cada lista | O3 |
+| Sistema/UI | E2E manual | Casos de prueba paso a paso (precondiciones, datos, oráculo, evidencia) | HU01 catálogo de álbumes, HU03 lista de artistas | O1 |
+| Sistema/UI | E2E automatizada | Espresso (Page Object + IdlingResources) con MockWebServer y fixtures deterministas | Flujo lista de álbumes y lista de artistas | O2, O3 |
 
 ### 2.5 Distribución de esfuerzo (pirámide + mini‑plan)
 - 60% unidad, 25% integración, 15% E2E/UI.
