@@ -1,9 +1,10 @@
 ## Estrategia de Pruebas
 
 ### Aplicación Bajo Pruebas
-- Nombre de la Aplicación: Vynil
+- Nombre de la Aplicación: Vinilos
 - Versión: 1.0.0
-- Descripción: 
+- Descripción:
+
 Vinilos es una aplicación móvil Android para la gestión y consulta de catálogos de música en formato vinilo. Desarrollada con Kotlin y Jetpack Compose, permite a usuarios visitantes explorar álbumes y artistas, mientras que coleccionistas pueden crear álbumes, agregar tracks, comentar, y gestionar sus colecciones personales.
 
 La app implementa arquitectura MVVM (Model-View-ViewModel) siguiendo principios de Clean Architecture, con capas claramente separadas: UI (Compose), ViewModels (StateFlow), y Model (Repositories + Retrofit). Se conecta al backend BackVynils API para obtener datos de álbumes, músicos y  coleccionistas en formato JSON
