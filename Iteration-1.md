@@ -25,6 +25,8 @@
 
 ## 1.2 Arquitectura
 ### 1.2.1. Modelo de Contexto
+<img width="610" height="260" alt="contexto" src="https://github.com/user-attachments/assets/4dbf4897-e4f6-4640-a7ba-44db502d982a" />
+
 ### 1.2.2. Modelo de Datos
 ### 1.2.3. Modelo de Componentes
 <img width="1871" height="550" alt="m_comp_it1" src="https://github.com/user-attachments/assets/a699024f-b99e-467b-9e00-96b45d29b249" />
