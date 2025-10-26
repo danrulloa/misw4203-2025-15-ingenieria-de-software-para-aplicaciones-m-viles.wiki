@@ -92,8 +92,31 @@ Cada equipo debera tener instalado:
 
 
 ## 3) Artefactos de Pruebas (entregables)
-1. Inventario de pruebas E2E manuales (tabla en Wiki) para HU01 y HU03.
+1. Inventario de pruebas E2E manuales para HU01 y HU03.
+
+| ID           | HU   | Prioridad | Precondiciones                 | Datos de prueba        | Pasos (resumen)                                  | Resultado esperado                                        | Evidencia (link) | Estado | Responsable |
+|--------------|------|-----------|--------------------------------|------------------------|--------------------------------------------------|-----------------------------------------------------------|------------------|--------|-------------|
+| E2E-HU01-01  | HU01 | Alta      | App instalada                  | —                      | Abrir app → esperar carga                        | Se lista ≥1 álbum con imagen y texto                      | [screenshot]()   | Pend.  | Nombre      |
+| E2E-HU01-02  | HU01 | Media     | E2E-HU01-01 OK                 | —                      | Hacer scroll                                     | Aparecen más álbumes sin errores                          | [screenshot]()   | Pend.  | Nombre      |
+| E2E-HU01-03  | HU01 | Media     | Mock vacío                     | `albums_list=[]`       | Abrir app                                        | Se muestra estado “sin resultados”                        | [screenshot]()   | Pend.  | Nombre      |
+| E2E-HU01-04  | HU01 | Alta      | Mock error 500                 | `error_500.json`       | Abrir app → tocar **Reintentar**                 | Mensaje de error + recuperación tras reintentar           | [video]()        | Pend.  | Nombre      |
+| E2E-HU03-01  | HU03 | Alta      | App instalada                  | —                      | Ir a **Artistas**                                | Lista de artistas visible (nombre/foto si aplica)         | [screenshot]()   | Pend.  | Nombre      |
+| E2E-HU03-02  | HU03 | Media     | E2E-HU03-01 OK                 | —                      | Hacer scroll                                     | Aparecen más artistas correctamente                       | [screenshot]()   | Pend.  | Nombre      |
+| E2E-HU03-03  | HU03 | Alta      | Mock error 500                 | `error_500.json`       | Abrir **Artistas** → tocar **Reintentar**        | Mensaje de error + recuperación tras reintentar           | [video]()        | Pend.  | Nombre      |
+
+
 2. Casos automatizados Espresso (suites Smoke + HU01 + HU03) con reporte.
+
+| ID        | HU   | Page Objects             | Fixture/Mock         | Dispositivo/AVD           | Resultado | Evidencia (reporte)                      | Commit/Tag       |
+|-----------|------|--------------------------|----------------------|---------------------------|----------|------------------------------------------|------------------|
+| SMK-01    | —    | `AlbumsListPage`         | `albums_list.json`   | AVD API 21, AVD API 33/34 | Pend.    | `app/build/reports/androidTests/...`     | v0.1.0-alpha     |
+| UI-HU01-01| HU01 | `AlbumsListPage`         | `albums_list.json`   | AVD API 21, AVD API 33/34 | Pend.    | …                                        | …                |
+| UI-HU01-02| HU01 | `AlbumsListPage`         | `albums_list.json`   | AVD API 21, AVD API 33/34 | Pend.    | …                                        | …                |
+| UI-HU01-03| HU01 | `AlbumsListPage`         | `error_500.json`     | AVD API 21, AVD API 33/34 | Pend.    | …                                        | …                |
+| UI-HU03-01| HU03 | `ArtistsListPage`        | `artists_list.json`  | AVD API 21, AVD API 33/34 | Pend.    | …                                        | …                |
+| UI-HU03-02| HU03 |`ArtistsListPage`        | `artists_list.json`  | AVD API 21, AVD API 33/34 | Pend.    | …                                        | …                |
+| UI-HU03-03| HU03 |`ArtistsListPage`        | `error_500.json`     | AVD API 21, AVD API 33/34 | Pend.    | …                                        | …                |
+
 3. Pruebas unitarias (ViewModel y mappers de ambas HU) y de integración (Repository + MockWebServer) con cobertura básica.
 4. Datos de prueba (*fixtures*): `albums_list.json`, `artists_list.json`, `empty_list.json`, `error_500.json`.
 5. Reporte de defectos (issues con plantilla y severidad) y evidencia en screenshots.
