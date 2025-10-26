@@ -37,6 +37,8 @@
 <img width="761" height="611" alt="Dominio" src="https://github.com/user-attachments/assets/540e131a-2574-4445-998d-a72f70bf4ccc" />
 
 ### 1.2.5. Modelo de Clases
+<img width="1804" height="750" alt="clases" src="https://github.com/user-attachments/assets/0c71f38e-a5bb-4d1f-9dfe-578ee32078f8" />
+
 
 ### 1.2.6. Diagrama de Paquetes
 <img width="3125" height="550" alt="paquetes" src="https://github.com/user-attachments/assets/f3a548ee-3a6a-4708-9edb-95ca0a879066" />
