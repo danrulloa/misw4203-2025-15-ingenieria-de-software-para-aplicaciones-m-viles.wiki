@@ -127,7 +127,7 @@ Cada equipo debera tener instalado:
 | SMK-01    | —    | `ui.smoke.EspressoSmokeTest#appStarts_composeHostIsVisible`  | AVD API 21, AVD API 33/34 | Espresso. | `app/build/reports/androidTests/...`     |
 | UI-HU03-01| HU03 | `ui.artists.Hu03ArtistListTest#openArtistsTab_andScrollList`  | AVD API 21, AVD API 33/34 | Espresso. | …                                        |
 | UI-HU01-01| HU01 | `ui.artists.Hu01AlbumsListTest#openAlbumsTab_andScrollList`  | AVD API 21, AVD API 33/34 | Espresso. | …                                        |
-| UI-HU01-03| HU01 | `AlbumsListPage`  | AVD API 21, AVD API 33/34 | Espresso. | …                                        |
+| UI-HU0#-0#| HU0# | `example`  | AVD API 21, AVD API 33/34 | Espresso. | …                                        |
 
 3. Pruebas unitarias (ViewModel y mappers de ambas HU) y de integración (Repository + MockWebServer) con cobertura básica.
 4. Datos de prueba (*fixtures*): `albums_list.json`, `artists_list.json`, `empty_list.json`, `error_500.json`.
