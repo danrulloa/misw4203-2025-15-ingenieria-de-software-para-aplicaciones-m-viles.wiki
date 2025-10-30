@@ -122,15 +122,12 @@ Cada equipo debera tener instalado:
 
 2. Casos automatizados Espresso (suites Smoke + HU01 + HU03) con reporte.
 
-| ID        | HU   | Page Objects             | Fixture/Mock         | Dispositivo/AVD           | Resultado | Evidencia (reporte)                      | Commit/Tag       |
-|-----------|------|--------------------------|----------------------|---------------------------|----------|------------------------------------------|------------------|
-| SMK-01    | —    | `AlbumsListPage`         | `albums_list.json`   | AVD API 21, AVD API 33/34 | Pend.    | `app/build/reports/androidTests/...`     | v0.1.0-alpha     |
-| UI-HU01-01| HU01 | `AlbumsListPage`         | `albums_list.json`   | AVD API 21, AVD API 33/34 | Pend.    | …                                        | …                |
-| UI-HU01-02| HU01 | `AlbumsListPage`         | `albums_list.json`   | AVD API 21, AVD API 33/34 | Pend.    | …                                        | …                |
-| UI-HU01-03| HU01 | `AlbumsListPage`         | `error_500.json`     | AVD API 21, AVD API 33/34 | Pend.    | …                                        | …                |
-| UI-HU03-01| HU03 | `ArtistsListPage`        | `artists_list.json`  | AVD API 21, AVD API 33/34 | Pend.    | …                                        | …                |
-| UI-HU03-02| HU03 |`ArtistsListPage`        | `artists_list.json`  | AVD API 21, AVD API 33/34 | Pend.    | …                                        | …                |
-| UI-HU03-03| HU03 |`ArtistsListPage`        | `error_500.json`     | AVD API 21, AVD API 33/34 | Pend.    | …                                        | …                |
+| ID        | HU   | Page Objects                                                 | Dispositivo/AVD           | Framework | Evidencia (reporte)                      |
+|-----------|------|--------------------------------------------------------------|---------------------------|-----------|------------------------------------------|
+| SMK-01    | —    | `ui.smoke.EspressoSmokeTest#appStarts_composeHostIsVisible`  | AVD API 21, AVD API 33/34 | Espresso. | `app/build/reports/androidTests/...`     |
+| UI-HU03-01| HU03 | `ui.artists.Hu03EspressoOnlyTest#openArtistsTab_andScrollList_usingOnlyEspresso`  | AVD API 21, AVD API 33/34 | Espresso. | …                                        |
+| UI-HU01-01| HU01 | `ui.artists.Hu03EspressoOnlyTest#openArtistsTab_andScrollList_usingOnlyEspresso`  | AVD API 21, AVD API 33/34 | Espresso. | …                                        |
+| UI-HU01-03| HU01 | `AlbumsListPage`  | AVD API 21, AVD API 33/34 | Espresso. | …                                        |
 
 3. Pruebas unitarias (ViewModel y mappers de ambas HU) y de integración (Repository + MockWebServer) con cobertura básica.
 4. Datos de prueba (*fixtures*): `albums_list.json`, `artists_list.json`, `empty_list.json`, `error_500.json`.
