@@ -34,16 +34,16 @@
 <img width="1575" height="617" alt="image" src="https://github.com/user-attachments/assets/c7220f82-d55c-428b-9eb7-a216655719d5" />
 
 ### 1.2.3. Modelo de Componentes
-<img width="1871" height="600" alt="m_comp_it1" src="https://github.com/user-attachments/assets/a699024f-b99e-467b-9e00-96b45d29b249" />
+<img width="1200" height="650" alt="m_comp_it1" src="https://github.com/user-attachments/assets/a699024f-b99e-467b-9e00-96b45d29b249" />
 
 ### 1.2.4. Modelo de Dominio
 <img width="380" height="311" alt="image" src="https://github.com/user-attachments/assets/93f26388-28f2-4bbc-bda1-0eab00ffd0ee" />
 
 ### 1.2.5. Modelo de Clases
-<img width="3899" height="700" alt="image" src="https://github.com/user-attachments/assets/7750407e-9212-4de0-a8ea-82ce69e078b6" />
+<img width="1900" height="700" alt="image" src="https://github.com/user-attachments/assets/7750407e-9212-4de0-a8ea-82ce69e078b6" />
 
 ### 1.2.6. Diagrama de Paquetes
-<img width="3563" height="700" alt="image" src="https://github.com/user-attachments/assets/071c473c-9d02-4e3d-a626-693e2e7f22e3" />
+<img width="1750" height="700" alt="image" src="https://github.com/user-attachments/assets/071c473c-9d02-4e3d-a626-693e2e7f22e3" />
 
 
 # 2. Contexto de la Estrategia de Pruebas
