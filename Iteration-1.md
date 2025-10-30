@@ -24,24 +24,26 @@
   - Manejo de estados: cargando / vacío / error de red.
 
 ## 1.2 Arquitectura
+
+### _**-->PARA VER MEJOR LOS DIAGRAMAS ES MEJOR ABRIR EN PESTAÑA NUEVA<--**_
+
 ### 1.2.1. Modelo de Contexto
 <img width="610" height="260" alt="contexto" src="https://github.com/user-attachments/assets/4dbf4897-e4f6-4640-a7ba-44db502d982a" />
 
 ### 1.2.2. Modelo de Datos
-<img width="1871" height="750" alt="data" src="https://github.com/user-attachments/assets/e3c2d92b-969d-4688-bce7-7ab3fc39436b" />
+<img width="1575" height="617" alt="image" src="https://github.com/user-attachments/assets/c7220f82-d55c-428b-9eb7-a216655719d5" />
 
 ### 1.2.3. Modelo de Componentes
-<img width="1871" height="550" alt="m_comp_it1" src="https://github.com/user-attachments/assets/a699024f-b99e-467b-9e00-96b45d29b249" />
+<img width="1871" height="600" alt="m_comp_it1" src="https://github.com/user-attachments/assets/a699024f-b99e-467b-9e00-96b45d29b249" />
 
 ### 1.2.4. Modelo de Dominio
-<img width="761" height="611" alt="Dominio" src="https://github.com/user-attachments/assets/540e131a-2574-4445-998d-a72f70bf4ccc" />
+<img width="380" height="311" alt="image" src="https://github.com/user-attachments/assets/93f26388-28f2-4bbc-bda1-0eab00ffd0ee" />
 
 ### 1.2.5. Modelo de Clases
-<img width="1804" height="750" alt="clases" src="https://github.com/user-attachments/assets/0c71f38e-a5bb-4d1f-9dfe-578ee32078f8" />
-
+<img width="3899" height="700" alt="image" src="https://github.com/user-attachments/assets/7750407e-9212-4de0-a8ea-82ce69e078b6" />
 
 ### 1.2.6. Diagrama de Paquetes
-<img width="3125" height="550" alt="paquetes" src="https://github.com/user-attachments/assets/f3a548ee-3a6a-4708-9edb-95ca0a879066" />
+<img width="3563" height="700" alt="image" src="https://github.com/user-attachments/assets/071c473c-9d02-4e3d-a626-693e2e7f22e3" />
 
 
 # 2. Contexto de la Estrategia de Pruebas
