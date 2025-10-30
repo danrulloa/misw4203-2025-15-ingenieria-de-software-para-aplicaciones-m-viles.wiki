@@ -150,4 +150,6 @@ https://github.com/user-attachments/assets/8f9cc6b4-96af-4440-8b35-e72cae3163f0
 
 ### 5.2. Reunión 2
 
+https://github.com/user-attachments/assets/89100748-c6dc-4523-9d62-04581b8a17bd
+
 ## 6. Retrospectiva
