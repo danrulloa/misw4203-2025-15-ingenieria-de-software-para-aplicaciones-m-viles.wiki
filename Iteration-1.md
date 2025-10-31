@@ -54,7 +54,7 @@
 |O1|Asegurar que las historias priorizadas de la iteración 1 cumplen criterios de aceptación funcionales con ≥ 95% de pasos exitosos en pruebas E2E manuales|
 |O2|Automatizar al menos 1 caso crítico por historia con Espresso, ejecutándose en un emulador/API 21 y un dispositivo físico/API más reciente.|
 |O3|Contener defectos de regresión: cero bloqueantes y ≤2 defectos Mayor abiertos al cierre del sprint.|
-|O4|Evidenciar en el repositorio una pila de pruebas coherente (piramide: 60% unitarias, 25% integración, 15% E2E) y un README reproducible para correrlas local/CI.|
+|O4|Evidenciar en el repositorio una pila de pruebas coherente (piramide: 80% unitarias, 20% E2E) y un README reproducible para correrlas local/CI.|
 |O5|Reportar resultados y lecciones en la Wiki (inventario de pruebas manuales, reportes de instrumentación Espresso, issues de defectos y acta de retrospectiva).|
 
 ### 2.2 Duracion de la iteración de Pruebas
@@ -62,7 +62,7 @@
 
 - D3–D6: Diseño/ejecución de pruebas manuales + unitarias.
 
-- D7–D10: Automatización Espresso + pruebas de integración.
+- D7–D10: Automatización Espresso.
 
 - D11–D12: Consolidar evidencias, cierre de issues y release tag.
 ### 2.3 Presupuesto de Pruebas
@@ -98,10 +98,10 @@ Cada equipo debera tener instalado:
 | Sistema/UI | E2E automatizada | Espresso (Page Object + IdlingResources) con MockWebServer y fixtures deterministas | Flujo lista de álbumes y lista de artistas | O2, O3 |
 
 ### 2.5 Distribución de esfuerzo (pirámide + mini‑plan)
-- 60% unidad, 25% integración, 15% E2E/UI.
+- 80% unidad, 20% E2E/UI.
 - Plan resumido:
   - Diseño/actualización de casos manuales (1 día).
-  - Unitarias/Integración por historia al construir la funcionalidad (flujo continuo).
+  - Unitarias por historia al construir la funcionalidad (flujo continuo).
   - Automatización Espresso de casos críticos (2–3 días acumulados).
   - Ejecución cruzada (emulador + 1 físico) y consolidación de evidencias (1 día).
 
@@ -129,7 +129,7 @@ Cada equipo debera tener instalado:
 | UI-HU01-01| HU01 | `ui.artists.Hu01AlbumsListTest#openAlbumsTab_andScrollList`  | AVD API 21, AVD API 33/34 | Espresso. | …                                        |
 | UI-HU0#-0#| HU0# | `example`  | AVD API 21, AVD API 33/34 | Espresso. | …                                        |
 
-3. Pruebas unitarias (ViewModel y mappers de ambas HU) y de integración (Repository + MockWebServer) con cobertura básica.
+3. Pruebas unitarias (ViewModel y mappers de ambas HU).
 4. Datos de prueba (*fixtures*): `albums_list.json`, `artists_list.json`, `empty_list.json`, `error_500.json`.
 5. Reporte de defectos (issues con plantilla y severidad) y evidencia en screenshots.
 6. APK listo para instalar (tag **release** en `main`).
