@@ -111,20 +111,18 @@ Cada equipo debera tener instalado:
 
 | ID           | HU   | Prioridad | Precondiciones                 | Datos de prueba        | Pasos (resumen)                                  | Resultado esperado                                        | Evidencia (link) | Estado | Responsable |
 |--------------|------|-----------|--------------------------------|------------------------|--------------------------------------------------|-----------------------------------------------------------|------------------|--------|-------------|
-| E2E-HU01-01  | HU01 | Alta      | App instalada                  | —                      | Abrir app → esperar carga                        | Se lista ≥1 álbum con imagen y texto                      | [Video](https://github.com/user-attachments/assets/84d83f8b-1f2a-4f06-9fb5-233b5a4fa2be)    | Pend.  | Nombre      |
-| E2E-HU01-02  | HU01 | Media     | E2E-HU01-01 OK                 | —                      | Hacer scroll                                     | Aparecen más álbumes sin errores                          | [Video](https://github.com/user-attachments/assets/84d83f8b-1f2a-4f06-9fb5-233b5a4fa2be)   | Pend.  | Nombre      |
-| E2E-HU03-01  | HU03 | Alta      | App instalada                  | —                      | Ir a **Artistas**                                | Lista de artistas visible (nombre/foto si aplica)         | [Video](https://github.com/user-attachments/assets/4c7bc557-3dc1-4eb3-9994-eb8f5d697bdc)   | Pend.  | Nombre      |
-| E2E-HU03-02  | HU03 | Media     | E2E-HU03-01 OK                 | —                      | Hacer scroll                                     | Aparecen más artistas correctamente                       | [Video](https://github.com/user-attachments/assets/4c7bc557-3dc1-4eb3-9994-eb8f5d697bdc)   | Pend.  | Nombre      |
+| E2E-HU01-01  | HU01 | Alta      | App instalada                  | —                      | Abrir app → esperar carga                        | Se lista ≥1 álbum con imagen y texto                      | [Video](https://github.com/user-attachments/assets/84d83f8b-1f2a-4f06-9fb5-233b5a4fa2be)    | Completada  | David Cruz |
+| E2E-HU01-02  | HU01 | Media     | E2E-HU01-01 OK                 | —                      | Hacer scroll                                     | Aparecen más álbumes sin errores                          | [Video](https://github.com/user-attachments/assets/84d83f8b-1f2a-4f06-9fb5-233b5a4fa2be)   | Completada  | David Cruz      |
+| E2E-HU03-01  | HU03 | Alta      | App instalada                  | —                      | Ir a **Artistas**                                | Lista de artistas visible (nombre/foto si aplica)         | [Video](https://github.com/user-attachments/assets/4c7bc557-3dc1-4eb3-9994-eb8f5d697bdc)   | Compeltada  | Nicolas Infante|
+| E2E-HU03-02  | HU03 | Media     | E2E-HU03-01 OK                 | —                      | Hacer scroll                                     | Aparecen más artistas correctamente                       | [Video](https://github.com/user-attachments/assets/4c7bc557-3dc1-4eb3-9994-eb8f5d697bdc)   | Completada | Nicolas Infante|
 
 
 2. Casos automatizados Espresso (suites Smoke + HU01 + HU03) con reporte.
 
 | ID        | HU   | Page Objects                                                 | Dispositivo/AVD           | Framework | Evidencia (reporte)                      |
 |-----------|------|--------------------------------------------------------------|---------------------------|-----------|------------------------------------------|
-| SMK-01    | —    | `ui.smoke.EspressoSmokeTest#appStarts_composeHostIsVisible`  | AVD API 21, AVD API 33/34 | Espresso. | `app/build/reports/androidTests/...`     |
-| UI-HU03-01| HU03 | `ui.artists.Hu03ArtistListTest#openArtistsTab_andScrollList`  | AVD API 21, AVD API 33/34 | Espresso. | …                                        |
-| UI-HU01-01| HU01 | `ui.artists.Hu01AlbumsListTest#openAlbumsTab_andScrollList`  | AVD API 21, AVD API 33/34 | Espresso. | …                                        |
-| UI-HU0#-0#| HU0# | `example`  | AVD API 21, AVD API 33/34 | Espresso. | …                                        |
+| E2E-HU01-01| HU01 | Navegación hasta la sección y verificar los datos  | AVD API 36 | Espresso. |[E2E Evidencia](https://github.com/user-attachments/assets/8a6577dd-21d3-4e78-8e23-9a300582dcdb)|
+| E2E-HU03-01| HU03 | Navegación hasta la sección y verificar los datos  | AVD API 36, AVD API 33/34 | Espresso. |[E2E Evidencia](https://github.com/user-attachments/assets/8a6577dd-21d3-4e78-8e23-9a300582dcdb) |
 
 3. Pruebas unitarias (ViewModel y mappers de ambas HU).
 4. Datos de prueba (*fixtures*): `albums_list.json`, `artists_list.json`, `empty_list.json`, `error_500.json`.
