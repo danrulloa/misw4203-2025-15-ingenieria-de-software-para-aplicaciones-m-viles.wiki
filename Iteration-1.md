@@ -52,7 +52,7 @@
 |Objetivo N°|Desccripción|
 |--|--|
 |O1|Asegurar que las historias priorizadas de la iteración 1 cumplen criterios de aceptación funcionales con ≥ 95% de pasos exitosos en pruebas E2E manuales|
-|O2|Automatizar al menos 1 caso crítico por historia con Espresso, ejecutándose en un emulador/API 21 y un dispositivo físico/API más reciente.|
+|O2|Automatizar al menos 1 caso crítico por historia con Espresso, ejecutándose en un emulador/API 36 y un dispositivo físico/API más reciente.|
 |O3|Contener defectos de regresión: cero bloqueantes y ≤2 defectos Mayor abiertos al cierre del sprint.|
 |O4|Evidenciar en el repositorio una pila de pruebas coherente (piramide: 80% unitarias, 20% E2E) y un README reproducible para correrlas local/CI.|
 |O5|Reportar resultados y lecciones en la Wiki (inventario de pruebas manuales, reportes de instrumentación Espresso, issues de defectos y acta de retrospectiva).|
@@ -83,10 +83,8 @@ pruebas. En este momento contamos con las siguientes máquinas.
 - PC. Windows 10 PRO, AMD Ryzen 5 3600, 16 RAM, 64bits
 - PC. Windows 11 Enterprise, 12th Gen Intel(R) Core(TM) i7-1270P 2.20 GHz, 32 GB RAM, 64 bits
 
-Cada equipo debera tener instalado: 
-- **Android Lollipop (API 21) o superior**:  
-  - **Obligatorio**: **Emulador API 21 (Lollipop)** para cumplir el requerimiento del documento.  
-  - **Recomendado**: **AVD/API 33 o 34** y, si es posible, **1 dispositivo físico** Android 8+ para evidenciar compatibilidad.  
+Cada equipo debera tener instalado:  
+- **Recomendado**: **AVD/API 35 o 36** y, si es posible, **1 dispositivo físico** Android 15+ para evidenciar compatibilidad.  
 - Android Studio (última versión), Gradle wrapper.  
 - Repositorio con GitFlow; CI opcional (GitHub Actions) para `assembleDebug`, `testDebugUnitTest`, `connectedDebugAndroidTest`.  
 - Almacenamiento de artefactos para **APK release** etiquetado.
@@ -122,13 +120,13 @@ Cada equipo debera tener instalado:
 | ID        | HU   | Page Objects                                                 | Dispositivo/AVD           | Framework | Evidencia (reporte)                      |
 |-----------|------|--------------------------------------------------------------|---------------------------|-----------|------------------------------------------|
 | E2E-HU01-01| HU01 | Navegación hasta la sección y verificar los datos  | AVD API 36 | Espresso. |[E2E Evidencia](https://github.com/user-attachments/assets/8a6577dd-21d3-4e78-8e23-9a300582dcdb)|
-| E2E-HU03-01| HU03 | Navegación hasta la sección y verificar los datos  | AVD API 36, AVD API 33/34 | Espresso. |[E2E Evidencia](https://github.com/user-attachments/assets/8a6577dd-21d3-4e78-8e23-9a300582dcdb) |
+| E2E-HU03-01| HU03 | Navegación hasta la sección y verificar los datos  | AVD API 36 | Espresso. |[E2E Evidencia](https://github.com/user-attachments/assets/8a6577dd-21d3-4e78-8e23-9a300582dcdb) |
 
 3. Pruebas unitarias (ViewModel y mappers de ambas HU).
 4. Datos de prueba (*fixtures*): `albums_list.json`, `artists_list.json`, `empty_list.json`, `error_500.json`.
 5. Reporte de defectos (issues con plantilla y severidad) y evidencia en screenshots.
 6. APK listo para instalar (tag **release** en `main`).
-7. README con pasos para AVD API 21 y 33/34 y ejecución de suites.
+7. README con pasos para AVD API 36 y ejecución de suites.
 
 ## 4. Diseño
 ### 4.1. Protitopo
