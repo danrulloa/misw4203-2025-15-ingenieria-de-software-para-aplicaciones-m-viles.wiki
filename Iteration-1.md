@@ -124,11 +124,11 @@ Cada equipo debera tener instalado:
 | E2E-HU03-01| HU03 | Navegación hasta la sección y verificar los datos  | AVD API 36 | Jetpack Compose testing API |[E2E Evidencia](https://github.com/user-attachments/assets/8a6577dd-21d3-4e78-8e23-9a300582dcdb) |
 | E2E-HU03-01| HU03 | Navegación hasta la sección y verificar los datos  | AVD API 21 | Jetpack Compose testing API |[E2E Evidencia](https://github.com/user-attachments/assets/f4adb902-399e-46a0-aa9d-1d6f39253c25) |
 
-3. Pruebas unitarias (ViewModel y mappers de ambas HU).
-4. Datos de prueba (*fixtures*): `albums_list.json`, `artists_list.json`, `empty_list.json`, `error_500.json`.
-5. Reporte de defectos (issues con plantilla y severidad) y evidencia en screenshots.
-6. APK listo para instalar (tag **release** en `main`).
-7. README con pasos para AVD API 36 y ejecución de suites.
+3. Reporte de defectos.
+
+En esta iteración solo se reportó 1 solo defecto:
+* [ISSUE1](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/issues/115)
+
 
 ## 4. Diseño
 ### 4.1. Protitopo
