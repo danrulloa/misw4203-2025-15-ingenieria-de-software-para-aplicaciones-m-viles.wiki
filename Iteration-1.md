@@ -54,7 +54,7 @@
 |O1|Asegurar que las historias priorizadas de la iteración 1 cumplen criterios de aceptación funcionales con ≥ 95% de pasos exitosos en pruebas E2E manuales|
 |O2|Automatizar al menos 1 caso crítico por historia con Jetpack Compose testing API, ejecutándose en un emulador/API 36 y un dispositivo físico/API más reciente.|
 |O3|Contener defectos de regresión: cero bloqueantes y ≤2 defectos Mayor abiertos al cierre del sprint.|
-|O4|Evidenciar en el repositorio una pila de pruebas coherente (piramide: 80% unitarias, 20% E2E) y un README reproducible para correrlas local/CI.|
+|O4|Evidenciar en el repositorio una pila de pruebas coherente (piramide: 60% unitarias, 20% manuales, 20% E2E)|
 |O5|Reportar resultados y lecciones en la Wiki (inventario de pruebas manuales, reportes de instrumentación Jetpack Compose testing API, issues de defectos y acta de retrospectiva).|
 
 ### 2.2 Duracion de la iteración de Pruebas
