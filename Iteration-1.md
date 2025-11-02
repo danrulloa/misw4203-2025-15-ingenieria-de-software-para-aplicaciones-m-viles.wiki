@@ -52,17 +52,17 @@
 |Objetivo N°|Desccripción|
 |--|--|
 |O1|Asegurar que las historias priorizadas de la iteración 1 cumplen criterios de aceptación funcionales con ≥ 95% de pasos exitosos en pruebas E2E manuales|
-|O2|Automatizar al menos 1 caso crítico por historia con Espresso, ejecutándose en un emulador/API 36 y un dispositivo físico/API más reciente.|
+|O2|Automatizar al menos 1 caso crítico por historia con Jetpack Compose testing API, ejecutándose en un emulador/API 36 y un dispositivo físico/API más reciente.|
 |O3|Contener defectos de regresión: cero bloqueantes y ≤2 defectos Mayor abiertos al cierre del sprint.|
 |O4|Evidenciar en el repositorio una pila de pruebas coherente (piramide: 80% unitarias, 20% E2E) y un README reproducible para correrlas local/CI.|
-|O5|Reportar resultados y lecciones en la Wiki (inventario de pruebas manuales, reportes de instrumentación Espresso, issues de defectos y acta de retrospectiva).|
+|O5|Reportar resultados y lecciones en la Wiki (inventario de pruebas manuales, reportes de instrumentación Jetpack Compose testing API, issues de defectos y acta de retrospectiva).|
 
 ### 2.2 Duracion de la iteración de Pruebas
 - D1–D2: Afinar historias, riesgos y datos de prueba.
 
 - D3–D6: Diseño/ejecución de pruebas manuales + unitarias.
 
-- D7–D10: Automatización Espresso.
+- D7–D10: Automatización Jetpack Compose testing API.
 
 - D11–D12: Consolidar evidencias, cierre de issues y release tag.
 ### 2.3 Presupuesto de Pruebas
@@ -93,14 +93,14 @@ Cada equipo debera tener instalado:
 | Nivel | Tipo | Técnica | Historias/Áreas | Objetivo |
 |---|---|---|---|---|
 | Sistema/UI | E2E manual | Casos de prueba paso a paso (precondiciones, datos, oráculo, evidencia) | HU01 catálogo de álbumes, HU03 lista de artistas | O1 |
-| Sistema/UI | E2E automatizada | Espresso (Page Object + IdlingResources) con MockWebServer y fixtures deterministas | Flujo lista de álbumes y lista de artistas | O2, O3 |
+| Sistema/UI | E2E automatizada | Jetpack Compose testing API (Page Object + IdlingResources) con MockWebServer y fixtures deterministas | Flujo lista de álbumes y lista de artistas | O2, O3 |
 
 ### 2.5 Distribución de esfuerzo (pirámide + mini‑plan)
 - 80% unidad, 20% E2E/UI.
 - Plan resumido:
   - Diseño/actualización de casos manuales (1 día).
   - Unitarias por historia al construir la funcionalidad (flujo continuo).
-  - Automatización Espresso de casos críticos (2–3 días acumulados).
+  - Automatización Jetpack Compose testing API de casos críticos (2–3 días acumulados).
   - Ejecución cruzada (emulador + 1 físico) y consolidación de evidencias (1 día).
 
 
@@ -115,12 +115,14 @@ Cada equipo debera tener instalado:
 | E2E-HU03-02  | HU03 | Media     | E2E-HU03-01 OK                 | —                      | Hacer scroll                                     | Aparecen más artistas correctamente                       | [Video](https://github.com/user-attachments/assets/4c7bc557-3dc1-4eb3-9994-eb8f5d697bdc)   | Completada | Nicolas Infante|
 
 
-2. Casos automatizados Espresso (suites Smoke + HU01 + HU03) con reporte.
+2. Casos automatizados Jetpack Compose testing API (HU01 + HU03) con reporte.
 
 | ID        | HU   | Page Objects                                                 | Dispositivo/AVD           | Framework | Evidencia (reporte)                      |
 |-----------|------|--------------------------------------------------------------|---------------------------|-----------|------------------------------------------|
-| E2E-HU01-01| HU01 | Navegación hasta la sección y verificar los datos  | AVD API 36 | Espresso. |[E2E Evidencia](https://github.com/user-attachments/assets/8a6577dd-21d3-4e78-8e23-9a300582dcdb)|
-| E2E-HU03-01| HU03 | Navegación hasta la sección y verificar los datos  | AVD API 36 | Espresso. |[E2E Evidencia](https://github.com/user-attachments/assets/8a6577dd-21d3-4e78-8e23-9a300582dcdb) |
+| E2E-HU01-01| HU01 | Navegación hasta la sección y verificar los datos  | AVD API 36 | Jetpack Compose testing API |[E2E Evidencia](https://github.com/user-attachments/assets/8a6577dd-21d3-4e78-8e23-9a300582dcdb)|
+| E2E-HU01-01| HU01 | Navegación hasta la sección y verificar los datos  | AVD API 21 | Jetpack Compose testing API |[E2E Evidencia](https://github.com/user-attachments/assets/f4adb902-399e-46a0-aa9d-1d6f39253c25)|
+| E2E-HU03-01| HU03 | Navegación hasta la sección y verificar los datos  | AVD API 36 | Jetpack Compose testing API |[E2E Evidencia](https://github.com/user-attachments/assets/8a6577dd-21d3-4e78-8e23-9a300582dcdb) |
+| E2E-HU03-01| HU03 | Navegación hasta la sección y verificar los datos  | AVD API 21 | Jetpack Compose testing API |[E2E Evidencia](https://github.com/user-attachments/assets/f4adb902-399e-46a0-aa9d-1d6f39253c25) |
 
 3. Pruebas unitarias (ViewModel y mappers de ambas HU).
 4. Datos de prueba (*fixtures*): `albums_list.json`, `artists_list.json`, `empty_list.json`, `error_500.json`.
