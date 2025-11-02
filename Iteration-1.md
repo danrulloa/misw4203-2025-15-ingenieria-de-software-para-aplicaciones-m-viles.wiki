@@ -96,7 +96,7 @@ Cada equipo debera tener instalado:
 | Sistema/UI | E2E automatizada | Jetpack Compose testing API (Page Object + IdlingResources) con MockWebServer y fixtures deterministas | Flujo lista de álbumes y lista de artistas | O2, O3 |
 
 ### 2.5 Distribución de esfuerzo (pirámide + mini‑plan)
-- 80% unidad, 20% E2E/UI.
+- 60% unidad, 20% manuales, 20% E2E.
 - Plan resumido:
   - Diseño/actualización de casos manuales (1 día).
   - Unitarias por historia al construir la funcionalidad (flujo continuo).
