@@ -147,3 +147,8 @@ https://github.com/user-attachments/assets/8f9cc6b4-96af-4440-8b35-e72cae3163f0
 https://github.com/user-attachments/assets/89100748-c6dc-4523-9d62-04581b8a17bd
 
 ## 6. Retrospectiva
+
+> OJO: Este video unifica la Retrospective de la Iteración 1 y la primera sesión de trabajo de la Iteración 2 o de la semana 5
+
+https://github.com/user-attachments/assets/e666f0c5-4c7a-40da-a260-cefc496c5741
+
