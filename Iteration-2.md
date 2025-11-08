@@ -56,10 +56,17 @@
 ### Protitopo
 ## -->[Link al Prototipo en Figma](https://www.figma.com/design/yzCLyTvHnWCQbdrf6LGhtH/Vinilos?node-id=7-1827&t=bngfYY70R2j1EHYr-1)<--
 
-https://github.com/user-attachments/assets/b4e55fab-200c-4fee-bd4e-de5b95a90aa7
+- Para esta iteración hicimos un ajuste en la lista de Coleccionistas
 
 ## Seguimiento
 ### Reunión 1
+> [OJO: Este video unifica la Retrospective de Iteración 1 y Reunión de semana 5/Reunión 1 de Iteración 2. Inicia en el minuto 50 de la grabación de Retrospective](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-1#6-retrospectiva)
+
+https://github.com/user-attachments/assets/1580225e-8a87-4b07-a4ca-6ce1f8ff32d5
+
+
+
+
 
 ### Reunión 2
 
