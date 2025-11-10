@@ -1,21 +1,3 @@
-## Checklist Iteración
-- [ ] APK Listo para Instalar
-- [ ] 5 HUs Implementadas
-  - [X] HU01 - Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan
-  - [X] HU03 - Consultar el listado de artistas|Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan
-  - [X] HU02 - Consultar la información detallada de un álbum|Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él
-  - [ ] HU04 - Consultar la información detallada de un artista|Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él
-  - [X] HU05 - Consultar listado de coleccionistas|Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese
-  - [ ] Diseño Arquitectónico
-  - [ ] Estrategia de Pruebas  
-  - Artefactos de Pruebas
-    - [X] Inventario
-    - [X] Script
-    - [ ] Casos de Prueba en Espresso
-    - [X] Reportes de Defectos
-    - [ ] Análisis de desempeño
-  - [ ] Código de la app con las historias de usuario seleccionadas por el equipo para la itertación
-- [ ] Retrospectiva
 
 ## Estrategia de Pruebas
 - Nombre de la Aplicación:
