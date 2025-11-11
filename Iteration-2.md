@@ -34,7 +34,7 @@
 <img width="610" height="260" alt="image" src="https://github.com/user-attachments/assets/4575d107-2254-42eb-be29-2c69939ec08a" />
 
 ### Modelo de Datos
-<img width="2100" height="750" alt="datos_iteration2" src="https://github.com/user-attachments/assets/a32f9257-61b0-4cd2-a7ef-d6588a319709" />
+<img width="1200" height="400" alt="datos_iteration2" src="https://github.com/user-attachments/assets/a32f9257-61b0-4cd2-a7ef-d6588a319709" />
 
 
 ### Modelo de Componentes
