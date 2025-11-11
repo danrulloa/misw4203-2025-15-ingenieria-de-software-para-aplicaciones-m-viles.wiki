@@ -51,3 +51,5 @@ https://github.com/user-attachments/assets/1580225e-8a87-4b07-a4ca-6ce1f8ff32d5
 
 ### Reunión 2
 
+### Reflexión de la estimación de la Iteración 1
+
