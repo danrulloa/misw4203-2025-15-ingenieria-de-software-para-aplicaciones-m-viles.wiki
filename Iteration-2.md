@@ -31,6 +31,8 @@
 ## Artefactos de Pruebas
 ## Arquitectura
 ### Modelo de Contexto
+<img width="610" height="260" alt="image" src="https://github.com/user-attachments/assets/4575d107-2254-42eb-be29-2c69939ec08a" />
+
 ### Modelo de Datos
 ### Modelo de Componentes
 ### Modelo de Dominio
