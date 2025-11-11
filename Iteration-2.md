@@ -52,7 +52,7 @@
 
 ### Gráfica de la velocidad Iteración 1
 
-<img width="1200" height="864" alt="image" src="https://github.com/user-attachments/assets/a7c50996-0d22-4309-8c23-802e0fb019fc" />
+<img width="800" height="550" alt="image" src="https://github.com/user-attachments/assets/a7c50996-0d22-4309-8c23-802e0fb019fc" />
 
 
 ### Reunión 1
