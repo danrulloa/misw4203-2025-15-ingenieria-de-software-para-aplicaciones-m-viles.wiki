@@ -61,5 +61,8 @@ https://github.com/user-attachments/assets/1580225e-8a87-4b07-a4ca-6ce1f8ff32d5
 
 ### Reunión 2
 
+https://github.com/user-attachments/assets/5a53d0ca-dbf8-4828-82c1-7466be71bd13
+
+
 
 
