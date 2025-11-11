@@ -41,6 +41,9 @@
 
 - Para esta iteración hicimos un ajuste en la lista de Coleccionistas
 
+## Reporte de Perfilamiento
+
+
 ## Micro Optimizaciones
 
 ## Seguimiento
