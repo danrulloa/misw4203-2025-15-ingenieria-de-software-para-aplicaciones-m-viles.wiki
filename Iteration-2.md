@@ -53,8 +53,12 @@
 
 ## Reporte de Perfilamiento
 
+https://github.com/user-attachments/assets/796b16a9-388d-4bd7-bf1d-85770d4a5e4b
 
 ## Micro Optimizaciones
+
+
+
 
 ## Co-rutinas
 
