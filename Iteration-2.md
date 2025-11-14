@@ -44,6 +44,9 @@
 ### Modelo de Dominio
 <img width="1200" height="500" alt="dominio_iteration2" src="https://github.com/user-attachments/assets/79c37b43-46f4-4acf-8304-0eae095ed526" />
 
+### Diagrama de Paquetes
+<img width="1200" height="400" alt="packs_iteration2" src="https://github.com/user-attachments/assets/185fafd0-d5f5-4a79-aa4d-c1a9ad9dd570" />
+
 
 ## Diseño
 ### Protitopo
