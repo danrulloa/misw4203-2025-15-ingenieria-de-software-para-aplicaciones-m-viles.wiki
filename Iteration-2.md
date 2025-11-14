@@ -62,9 +62,11 @@ https://github.com/user-attachments/assets/796b16a9-388d-4bd7-bf1d-85770d4a5e4b
 
 ## Co-rutinas
 
-### Lista de Álbumes
+Las corutinas de Kotlin permiten ejecutar operaciones asíncronas sin bloquear el hilo principal. En esta aplicación, se utilizan para realizar llamadas de red, actualizar estados de UI y manejar el ciclo de vida de componentes de forma automática mediante structured concurrency.
 
-#### Capa de UI - `LaunchedEffect`
+## Feature: Lista de Álbumes
+
+### LaunchedEffect
 
 **Ubicación:** `MainActivity.kt:109-113`
 
@@ -76,20 +78,15 @@ LaunchedEffect(Unit) {
 }
 ```
 
-**Tipo de corutina:** `LaunchedEffect` (Compose coroutine builder)
+**Tipo:** Compose coroutine builder
 
-**Qué hace:**
-- Crea una corutina que se ejecuta cuando el composable entra en composición
-- Se cancela automáticamente cuando el usuario sale de la pantalla de álbumes
-- Ejecuta `loadAlbums()` solo una vez (key = `Unit`)
-
-**Beneficio:** Evita cargar datos múltiples veces y previene memory leaks
+**Beneficio:** Se ejecuta al entrar en composición y se cancela automáticamente al salir, evitando memory leaks
 
 ---
 
-#### Capa de ViewModel - `viewModelScope.launch`
+### viewModelScope.launch
 
-**Ubicación:** `AlbumViewModel.kt:34-40`
+**Ubicación:** `AlbumViewModel.kt:33-41`
 
 ```kotlin
 fun loadAlbums() {
@@ -103,18 +100,13 @@ fun loadAlbums() {
 }
 ```
 
-**Tipo de corutina:** `viewModelScope.launch` (Lifecycle-aware coroutine scope)
+**Tipo:** ViewModel coroutine scope
 
-**Qué hace:**
-- Lanza una corutina que se ejecuta de forma asíncrona
-- Se suspende en `repository.getAlbums()` sin bloquear el UI thread
-- Se cancela automáticamente cuando el ViewModel es destruido
-
-**Beneficio:** La UI no se congela mientras se cargan los datos, y no hay memory leaks
+**Beneficio:** Se cancela automáticamente cuando el ViewModel se destruye, lifecycle-aware
 
 ---
 
-#### Capa de Repository - `suspend fun`
+### suspend fun (Repository)
 
 **Ubicación:** `AlbumRepository.kt:15-17`
 
@@ -124,66 +116,253 @@ suspend fun getAlbums(): NetworkResult<List<AlbumDto>> {
 }
 ```
 
-**Tipo de corutina:** `suspend function` (función que puede suspenderse)
+**Tipo:** Suspend function
 
-**Qué hace:**
-- Marca la función como "suspendable" (puede pausarse y reanudarse)
-- Solo puede ser llamada desde otra corutina o suspend function
-- Propaga la suspensión hacia la capa de red
-
-**Beneficio:** Permite encadenar operaciones asíncronas de forma limpia
+**Beneficio:** Propaga la suspensión sin crear scopes propios, permite encadenar operaciones asíncronas
 
 ---
 
-#### Capa de Network Adapter - `suspend fun`
+### suspend fun + withContext (Network Adapter)
 
-**Ubicación:** `NetworkServiceAdapterAlbums.kt:21-28`
+**Ubicación:** `NetworkServiceAdapterAlbums.kt:19-38`
 
 ```kotlin
-suspend fun getAlbums(): NetworkResult<List<AlbumDto>> {
-    return try {
-        val dtos: List<AlbumDto> = api.getAlbums()
-        NetworkResult.Success(dtos)
-    } catch (e: Exception) {
-        NetworkResult.Error("Unknown network error", e)
+class NetworkServiceAdapterAlbums(
+    private val api: AlbumApi,
+    private val ioDispatcher: CoroutineDispatcher = Dispatchers.IO
+) {
+    suspend fun getAlbums(): NetworkResult<List<AlbumDto>> {
+        return try {
+            val dtos: List<AlbumDto> = withContext(ioDispatcher) {
+                api.getAlbums()
+            }
+            NetworkResult.Success(dtos)
+        } catch (e: Exception) {
+            NetworkResult.Error("Unknown network error", e)
+        }
     }
 }
 ```
 
-**Tipo de corutina:** `suspend function` con manejo de excepciones
+**Tipo:** Suspend function con cambio de contexto explícito
 
-**Qué hace:**
-- Ejecuta la llamada de red de forma suspendible
-- Captura excepciones de red y las convierte en `NetworkResult.Error`
-- Se suspende mientras espera la respuesta HTTP
-
-**Beneficio:** Manejo de errores limpio y centralizado
+**Beneficio:** Dispatcher inyectado como parámetro permite testing con TestDispatcher. Ejecución explícita en IO thread para operaciones de red
 
 ---
 
-#### Capa de Retrofit API - `suspend fun`
+### suspend fun (Retrofit)
 
-**Ubicación:** `AlbumApi.kt` (interfaz Retrofit)
+**Ubicación:** `AlbumApi.kt:8`
 
 ```kotlin
 @GET("albums")
 suspend fun getAlbums(): List<AlbumDto>
 ```
 
-**Tipo de corutina:** `suspend function` en interfaz Retrofit
+**Tipo:** Retrofit suspend function
 
-**Qué hace:**
-- Retrofit ejecuta la petición HTTP en un thread de IO (background)
-- Parsea el JSON a objetos Kotlin con Moshi
-- Retorna el control al hilo original (Main) cuando termina
-
-**Beneficio:** Integración nativa de Retrofit con corutinas (sin callbacks)
+**Beneficio:** Integración nativa con corutinas, Retrofit maneja el threading internamente
 
 ---
 
-### Lista de Coleccionistas
+## Feature: Detalle de Álbum
 
-#### Capa de UI - `LaunchedEffect`
+### LaunchedEffect
+
+**Ubicación:** `AlbumDetailScreen.kt:52-54`
+
+```kotlin
+LaunchedEffect(key1 = albumId) {
+    viewModel.loadAlbum(albumId)
+}
+```
+
+**Tipo:** Compose coroutine builder con key
+
+**Beneficio:** Se re-ejecuta cuando el albumId cambia, permite recarga dinámica
+
+---
+
+### viewModelScope.launch
+
+**Ubicación:** `AlbumViewModel.kt:43-51`
+
+```kotlin
+fun loadAlbum(id: Long) {
+    viewModelScope.launch {
+        _albumDetailState.value = AlbumDetailUiState.Loading
+        when (val result = repository.getAlbum(id)) {
+            is NetworkResult.Success -> _albumDetailState.value = AlbumDetailUiState.Success(result.data)
+            is NetworkResult.Error -> _albumDetailState.value = AlbumDetailUiState.Error(result.message)
+        }
+    }
+}
+```
+
+**Tipo:** ViewModel coroutine scope
+
+**Beneficio:** Manejo independiente de estado para detalle vs lista
+
+---
+
+### suspend fun (Repository)
+
+**Ubicación:** `AlbumRepository.kt:19-21`
+
+```kotlin
+suspend fun getAlbum(id: Long): NetworkResult<AlbumDto> {
+    return serviceAdapter.getAlbum(id)
+}
+```
+
+**Tipo:** Suspend function
+
+**Beneficio:** Delegación simple al adapter, mantiene arquitectura en capas
+
+---
+
+### suspend fun + withContext (Network Adapter)
+
+**Ubicación:** `NetworkServiceAdapterAlbums.kt:42-52`
+
+```kotlin
+suspend fun getAlbum(id: Long): NetworkResult<AlbumDto> {
+    return try {
+        val dto = withContext(ioDispatcher) {
+            api.getAlbum(id)
+        }
+        NetworkResult.Success(dto)
+    } catch (e: Exception) {
+        NetworkResult.Error("Unknown network error", e)
+    }
+}
+```
+
+**Tipo:** Suspend function con cambio de contexto explícito
+
+**Beneficio:** Consistencia con getAlbums(), dispatcher inyectado testeable
+
+---
+
+### suspend fun (Retrofit)
+
+**Ubicación:** `AlbumApi.kt:11-12`
+
+```kotlin
+@GET("albums/{id}")
+suspend fun getAlbum(@Path("id") id: Long): AlbumDto
+```
+
+**Tipo:** Retrofit suspend function
+
+**Beneficio:** Soporte nativo de parámetros path con corutinas
+
+---
+
+## Feature: Lista de Músicos
+
+### LaunchedEffect
+
+**Ubicación:** `MainActivity.kt` (musicians section)
+
+```kotlin
+LaunchedEffect(Unit) {
+    if (state is MusicianViewModel.UiState.Idle) {
+        vm.loadMusicians()
+    }
+}
+```
+
+**Tipo:** Compose coroutine builder
+
+**Beneficio:** Carga única al entrar en composición
+
+---
+
+### viewModelScope.launch
+
+**Ubicación:** `MusicianViewModel.kt:30-38`
+
+```kotlin
+fun loadMusicians() {
+    viewModelScope.launch {
+        _state.value = UiState.Loading
+        when (val result = repository.getMusicians()) {
+            is NetworkResult.Success -> _state.value = UiState.Success(result.data)
+            is NetworkResult.Error -> _state.value = UiState.Error(result.message)
+        }
+    }
+}
+```
+
+**Tipo:** ViewModel coroutine scope
+
+**Beneficio:** Cancelación automática lifecycle-aware
+
+---
+
+### suspend fun (Repository)
+
+**Ubicación:** `MusicianRepository.kt:15-17`
+
+```kotlin
+suspend fun getMusicians(): NetworkResult<List<MusicianDto>> {
+    return serviceAdapter.getMusicians()
+}
+```
+
+**Tipo:** Suspend function
+
+**Beneficio:** Delegación simple sin crear scopes adicionales
+
+---
+
+### suspend fun + withContext (Network Adapter)
+
+**Ubicación:** `NetworkServiceAdapterMusicians.kt:27-46`
+
+```kotlin
+class NetworkServiceAdapterMusicians(
+    private val api: MusicianApi,
+    private val ioDispatcher: CoroutineDispatcher = Dispatchers.IO
+) {
+    suspend fun getMusicians(): NetworkResult<List<MusicianDto>> {
+        return try {
+            val dtos: List<MusicianDto> = withContext(ioDispatcher) {
+                api.getMusicians()
+            }
+            NetworkResult.Success(dtos)
+        } catch (e: Exception) {
+            NetworkResult.Error("Unknown network error", e)
+        }
+    }
+}
+```
+
+**Tipo:** Suspend function con cambio de contexto explícito
+
+**Beneficio:** Dispatcher inyectado como parámetro permite inyectar TestDispatcher en tests
+
+---
+
+### suspend fun (Retrofit)
+
+**Ubicación:** `MusicianApi.kt:8`
+
+```kotlin
+@GET("musicians")
+suspend fun getMusicians(): List<MusicianDto>
+```
+
+**Tipo:** Retrofit suspend function
+
+**Beneficio:** Integración nativa sin callbacks
+
+---
+
+## Feature: Lista de Coleccionistas
+
+### LaunchedEffect
 
 **Ubicación:** `MainActivity.kt:161-165`
 
@@ -195,15 +374,15 @@ LaunchedEffect(Unit) {
 }
 ```
 
-**Tipo de corutina:** `LaunchedEffect` (Compose coroutine builder)
+**Tipo:** Compose coroutine builder
 
-**Función:** Inicia la carga de coleccionistas una sola vez cuando se entra a la pantalla
+**Beneficio:** Ejecución única al renderizar, cancelación automática
 
 ---
 
-#### Capa de ViewModel - `viewModelScope.launch`
+### viewModelScope.launch
 
-**Ubicación:** `CollectorViewModel.kt:31-37`
+**Ubicación:** `CollectorViewModel.kt:30-38`
 
 ```kotlin
 fun loadCollectors() {
@@ -217,13 +396,13 @@ fun loadCollectors() {
 }
 ```
 
-**Tipo de corutina:** `viewModelScope.launch`
+**Tipo:** ViewModel coroutine scope
 
-**Función:** Coordina la carga de coleccionistas de forma asíncrona y lifecycle-aware
+**Beneficio:** Atado al ciclo de vida del ViewModel
 
 ---
 
-#### Capa de Repository - `suspend fun`
+### suspend fun (Repository)
 
 **Ubicación:** `CollectorRepository.kt:15-17`
 
@@ -233,34 +412,41 @@ suspend fun getCollectors(): NetworkResult<List<CollectorDto>> {
 }
 ```
 
-**Tipo de corutina:** `suspend function`
+**Tipo:** Suspend function
 
-**Función:** Delega la carga de datos al network adapter de forma suspendible
+**Beneficio:** Mantiene arquitectura en capas sin complejidad adicional
 
 ---
 
-#### Capa de Network Adapter - `suspend fun`
+### suspend fun + withContext (Network Adapter)
 
-**Ubicación:** `NetworkServiceAdapterCollectors.kt:21-28`
+**Ubicación:** `NetworkServiceAdapterCollectors.kt:19-38`
 
 ```kotlin
-suspend fun getCollectors(): NetworkResult<List<CollectorDto>> {
-    return try {
-        val dtos: List<CollectorDto> = api.getCollectors()
-        NetworkResult.Success(dtos)
-    } catch (e: Exception) {
-        NetworkResult.Error("Unknown network error", e)
+class NetworkServiceAdapterCollectors(
+    private val api: CollectorApi,
+    private val ioDispatcher: CoroutineDispatcher = Dispatchers.IO
+) {
+    suspend fun getCollectors(): NetworkResult<List<CollectorDto>> {
+        return try {
+            val dtos: List<CollectorDto> = withContext(ioDispatcher) {
+                api.getCollectors()
+            }
+            NetworkResult.Success(dtos)
+        } catch (e: Exception) {
+            NetworkResult.Error("Unknown network error", e)
+        }
     }
 }
 ```
 
-**Tipo de corutina:** `suspend function` con error handling
+**Tipo:** Suspend function con cambio de contexto explícito
 
-**Función:** Ejecuta la llamada HTTP y maneja errores de red
+**Beneficio:** Ejecución explícita en IO thread, dispatcher inyectado testeable
 
 ---
 
-#### Capa de Retrofit API - `suspend fun`
+### suspend fun (Retrofit)
 
 **Ubicación:** `CollectorApi.kt:8`
 
@@ -269,10 +455,53 @@ suspend fun getCollectors(): NetworkResult<List<CollectorDto>> {
 suspend fun getCollectors(): List<CollectorDto>
 ```
 
-**Tipo de corutina:** `suspend function` en Retrofit
+**Tipo:** Retrofit suspend function
 
-**Función:** Define el endpoint HTTP con soporte nativo de corutinas
+**Beneficio:** Manejo interno de threading por Retrofit
 
+---
+
+## Tabla Resumen
+
+| Feature | Capa | Tipo de Corutina | Dispatcher | Ubicación |
+|---------|------|------------------|------------|-----------|
+| Lista Álbumes | UI | LaunchedEffect | Main | MainActivity.kt:109 |
+| Lista Álbumes | ViewModel | viewModelScope.launch | Main | AlbumViewModel.kt:33 |
+| Lista Álbumes | Repository | suspend fun | Heredado | AlbumRepository.kt:15 |
+| Lista Álbumes | Network Adapter | suspend fun + withContext | IO (inyectado) | NetworkServiceAdapterAlbums.kt:28 |
+| Lista Álbumes | Retrofit API | suspend fun | IO (interno) | AlbumApi.kt:8 |
+| Detalle Álbum | UI | LaunchedEffect | Main | AlbumDetailScreen.kt:52 |
+| Detalle Álbum | ViewModel | viewModelScope.launch | Main | AlbumViewModel.kt:43 |
+| Detalle Álbum | Repository | suspend fun | Heredado | AlbumRepository.kt:19 |
+| Detalle Álbum | Network Adapter | suspend fun + withContext | IO (inyectado) | NetworkServiceAdapterAlbums.kt:42 |
+| Detalle Álbum | Retrofit API | suspend fun | IO (interno) | AlbumApi.kt:11 |
+| Lista Músicos | UI | LaunchedEffect | Main | MainActivity.kt |
+| Lista Músicos | ViewModel | viewModelScope.launch | Main | MusicianViewModel.kt:30 |
+| Lista Músicos | Repository | suspend fun | Heredado | MusicianRepository.kt:15 |
+| Lista Músicos | Network Adapter | suspend fun + withContext | IO (inyectado) | NetworkServiceAdapterMusicians.kt:37 |
+| Lista Músicos | Retrofit API | suspend fun | IO (interno) | MusicianApi.kt:8 |
+| Lista Coleccionistas | UI | LaunchedEffect | Main | MainActivity.kt:161 |
+| Lista Coleccionistas | ViewModel | viewModelScope.launch | Main | CollectorViewModel.kt:30 |
+| Lista Coleccionistas | Repository | suspend fun | Heredado | CollectorRepository.kt:15 |
+| Lista Coleccionistas | Network Adapter | suspend fun + withContext | IO (inyectado) | NetworkServiceAdapterCollectors.kt:29 |
+| Lista Coleccionistas | Retrofit API | suspend fun | IO (interno) | CollectorApi.kt:8 |
+
+---
+
+## Dispatchers Utilizados
+
+**Dispatchers.Main:** Usado implícitamente en viewModelScope y LaunchedEffect para operaciones de UI
+
+**Dispatchers.IO:** Inyectado explícitamente en Network Adapters mediante constructor para operaciones de red. Permite inyección de TestDispatcher en tests unitarios
+
+---
+
+## Cancelación
+
+**Automática:** LaunchedEffect se cancela al salir de composición. viewModelScope se cancela en ViewModel.onCleared()
+
+**Cooperativa:** suspend functions respetan la cancelación del scope padre a través de checkpoints de suspensión
+---
 
 ## Seguimiento
 
