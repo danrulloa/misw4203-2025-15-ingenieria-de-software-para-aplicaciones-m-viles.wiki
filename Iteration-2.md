@@ -92,6 +92,10 @@ Despues:
 
 <img width="1362" height="460" alt="image" src="https://github.com/user-attachments/assets/aed3cf7b-36f4-43ea-8eda-14cda99f9d27" />
 
+Reporte final:
+
+<img width="1493" height="800" alt="image" src="https://github.com/user-attachments/assets/bbdd67f0-da94-414b-97bf-9aaaa96b5267" />
+
 
 
 
