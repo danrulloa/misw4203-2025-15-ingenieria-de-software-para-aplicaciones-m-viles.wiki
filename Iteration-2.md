@@ -59,6 +59,41 @@
 https://github.com/user-attachments/assets/796b16a9-388d-4bd7-bf1d-85770d4a5e4b
 
 ## Micro Optimizaciones
+Para esta sección, se utilizo la herramienta de analisis de codigo SonarQube, donde nos arrojo el reporte sobre el estatus del codigo de la aplicacion de Android Studio. Para cuando se genero el reporte, este habia identificado 11 code-smells, donde se solucionaron 3 criticos, dejando 9 code-smells aun por corregir. 
+<img width="1348" height="373" alt="image" src="https://github.com/user-attachments/assets/127c2e3a-7cce-4cac-b35b-416f0a5247b8" />
+
+MainActivity.kt:
+
+antes:
+
+<img width="971" height="783" alt="image" src="https://github.com/user-attachments/assets/7934ffa1-dac7-4aa5-8b72-d9a239c9aa6a" />
+
+despues:
+
+<img width="800" height="793" alt="image" src="https://github.com/user-attachments/assets/8e1c9a42-a827-4cc2-8369-4cc75fb4625a" />
+
+
+ic_launcher_round.xml:
+
+Antes:
+
+<img width="1210" height="417" alt="image" src="https://github.com/user-attachments/assets/45e076d5-c501-48ed-b309-36b780970f09" />
+
+Despues: 
+
+<img width="1102" height="392" alt="image" src="https://github.com/user-attachments/assets/eab5c98b-2b55-4636-9c80-e3b3472109b9" />
+
+ic_launcher.xml:
+
+Antes:
+<img width="1438" height="358" alt="image" src="https://github.com/user-attachments/assets/47ad513f-8757-4dce-a887-149dc87d1ab0" />
+
+Despues: 
+
+<img width="1362" height="460" alt="image" src="https://github.com/user-attachments/assets/aed3cf7b-36f4-43ea-8eda-14cda99f9d27" />
+
+
+
 
 
 
