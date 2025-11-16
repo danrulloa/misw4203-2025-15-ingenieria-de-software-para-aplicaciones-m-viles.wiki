@@ -1,33 +1,34 @@
 
 ## Estrategia de Pruebas
-- Nombre de la Aplicación:
-- Versión:
-- Descripción: 
+- Nombre de la Aplicación: Vinilos
+- Versión: 1.0
+- Descripción: Estrategia de pruebas basada en pirámide para la aplicación Android Vinilos.
+
 #### Contexto de la Estrategia de Pruebas
 - Objetivos:
 
 |Objetivo N°|Desccripción|
 |--|--|
-|||
-|||
-|||
-|||
-|||
-- Duracion de la iteración de Pruebas
+|1|Garantizar calidad mediante modelo pirámide|
+|2|Validar lógica con pruebas unitarias JUnit|
+|3|Asegurar integración datos/API|
+|4|Validar flujos E2E con Espresso|
+|5|Medir desempeño de la app|
+
+- Duracion de la iteración de Pruebas: 2 semanas
 - Presupuesto de Pruebas
-  - Recursos Humanos
-  - Recursos Computacionales
+  - Recursos Humanos: 3 devs + 1 QA
+  - Recursos Computacionales: Emuladores Android + laptops
 - TNT (Técnicas, Niveles y Tipos)
 
 |Nivel|Tipo|Técnica|Objetivo|
 |--|--|--|--|
-||||||||
-||||||||
-||||||||
-||||||||
-||||||||
+|Unitarias|Lógica|JUnit + MockK|Validar ViewModels y reglas|
+|Integración|Datos/API|Room in-memory + MockWebServer|Validar flujo datos|
+|E2E|UI|Espresso|Validar flujos críticos|
+|Performance|Desempeño|Android Profiler|Tiempo carga y uso recursos|
 
-- Distribución de Esfuerzo
+- Distribución de Esfuerzo: Unitarias 70%, Integración 20%, E2E 10%, Performance continuo.
 ## Artefactos de Pruebas
 ## Arquitectura
 ### Modelo de Contexto
