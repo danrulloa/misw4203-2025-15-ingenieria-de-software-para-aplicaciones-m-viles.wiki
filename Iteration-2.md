@@ -1,4 +1,3 @@
-
 ## Estrategia de Pruebas
 - Nombre de la Aplicación: Vinilos
 - Versión: 1.0
@@ -19,7 +18,10 @@
 - Presupuesto de Pruebas
   - Recursos Humanos: 3 devs + 1 QA
   - Recursos Computacionales: Emuladores Android + laptops
-- TNT (Técnicas, Niveles y Tipos)
+
+---
+
+## TNT (Técnicas, Niveles y Tipos)
 
 |Nivel|Tipo|Técnica|Objetivo|
 |--|--|--|--|
@@ -28,8 +30,25 @@
 |E2E|UI|Espresso|Validar flujos críticos|
 |Performance|Desempeño|Android Profiler|Tiempo carga y uso recursos|
 
-- Distribución de Esfuerzo: Unitarias 70%, Integración 20%, E2E 10%, Performance continuo.
+- **Distribución de Esfuerzo:**  
+  - **Unitarias:** 70%  
+  - **Integración:** 20%  
+  - **E2E:** 10%  
+  - **Performance:** Actividad continua  
+
+---
+
 ## Artefactos de Pruebas
+- **Casos de prueba unitarios:** Pruebas JUnit cubriendo ViewModels, mapeadores y lógica de negocio.  
+- **Casos de integración:** Scripts de verificación de repositorios, Room y MockWebServer.  
+- **Casos E2E con Espresso:** Escenarios de navegación, carga de listas, detalles y manejo de errores.  
+- **Reportes automáticos CI:**  
+  - Logs JUnit  
+  - Reportes HTML de pruebas instrumentadas  
+  - Métricas de ejecución  
+- **Evidencias de pruebas manuales:** Capturas, videos y observaciones de pruebas exploratorias.  
+- **Resultados de desempeño:** Capturas de Android Profiler (CPU, memoria, red).  
+- **Checklist de criterios de aceptación:** Validación de flujos críticos y performance.  
 ## Arquitectura
 ### Modelo de Contexto
 <img width="610" height="260" alt="image" src="https://github.com/user-attachments/assets/4575d107-2254-42eb-be29-2c69939ec08a" />
