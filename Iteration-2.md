@@ -545,11 +545,19 @@ suspend fun getCollectors(): List<CollectorDto>
 **Cooperativa:** suspend functions respetan la cancelación del scope padre a través de checkpoints de suspensión
 ---
 
+## Uso de Room dentro de la aplicación
+
+
+https://github.com/user-attachments/assets/fb7adbb8-56b8-48fc-ac8b-6695bf70c059
+
+
 ## Seguimiento
 
 ### Reflexión de la estimación de la Iteración 1
 
 #### Logros
+
+
 
 Durante esta iteración, el equipo logró:
 
