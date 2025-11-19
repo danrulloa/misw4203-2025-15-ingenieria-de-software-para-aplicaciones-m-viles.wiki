@@ -72,6 +72,12 @@ https://github.com/user-attachments/assets/b4e55fab-200c-4fee-bd4e-de5b95a90aa7
 
 ### Reunión 1
 
+https://github.com/user-attachments/assets/3e349720-ead8-4fe3-af83-e062f749b8ff
+
+
 ### Reunión 2
 
 ## Retrospectiva
+
+https://github.com/user-attachments/assets/3812ab2e-20fe-491f-bfcc-0546b088841b
+
