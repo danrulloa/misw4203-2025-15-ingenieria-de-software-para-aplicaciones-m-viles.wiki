@@ -63,6 +63,13 @@
 https://github.com/user-attachments/assets/b4e55fab-200c-4fee-bd4e-de5b95a90aa7
 
 ## Seguimiento
+
+### Reflexión Velocidad Iteración 2
+
+#### Burndown - Burnup
+<img width="1200" height="864" alt="Burn_down_up_iteration2" src="https://github.com/user-attachments/assets/b9c8f7a8-3fba-4b5b-86ab-303f8b596635" />
+
+
 ### Reunión 1
 
 ### Reunión 2
