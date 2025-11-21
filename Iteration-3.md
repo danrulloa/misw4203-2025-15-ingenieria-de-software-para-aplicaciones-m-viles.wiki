@@ -137,7 +137,32 @@ https://github.com/user-attachments/assets/b4e55fab-200c-4fee-bd4e-de5b95a90aa7
 ### Reflexión Velocidad Iteración 2
 
 #### Burndown - Burnup
-<img width="1200" height="864" alt="Burn_down_up_iteration2" src="https://github.com/user-attachments/assets/b9c8f7a8-3fba-4b5b-86ab-303f8b596635" />
+<img width="900" height="604" alt="Burn_down_up_iteration2" src="https://github.com/user-attachments/assets/b9c8f7a8-3fba-4b5b-86ab-303f8b596635" />
+
+Al analizar el comportamiento del Burndown Chart para la Iteración 2, es importante contextualizar los datos visualizados frente a la ejecución real del sprint.
+
+#### Estimaciones y Capacidad
+Para esta iteración, decidimos mantener las estimaciones originales sin realizar ajustes. Aunque nuestra capacidad técnica y velocidad de desarrollo mejoraron notablemente, no reflejamos esto reduciendo los tiempos estimados. En su lugar, aprovechamos esta mayor eficiencia para abarcar un alcance más amplio que no estaba inicialmente contemplado en la velocidad base.
+
+Este alcance adicional incluyó:
+*   Resolución de *issues* identificados durante el desarrollo.
+*   Aumento en los artefactos de la estrategia de pruebas.
+*   Implementación de corrutinas para mejor manejo de asincronía.
+*   Micro-optimizaciones en el código.
+
+#### Cierre del Sprint
+En la gráfica se puede observar que el trabajo restante no llega a cero al final del periodo. Esto no se debe a que el trabajo haya quedado incompleto, sino a un tema administrativo en la actualización de los ítems en la herramienta de gestión. Como discutimos en la Retrospectiva, el sprint se completó satisfactoriamente, cubriendo los objetivos planteados.
+
+#### Proyección para la Iteración 3
+
+Siguiendo la misma línea de pensamiento, para la próxima iteración **no ajustaremos las estimaciones**. Nuestra estrategia será nuevamente utilizar nuestra capacidad mejorada para absorber un incremento en la complejidad y calidad del entregable, en lugar de simplemente hacer "más rápido" lo mismo.
+
+El enfoque estará en:
+1.  Implementar la estrategia de pruebas actualizada con mayor cobertura.
+2.  Desarrollar más historias de usuario cumpliendo con todo el alcance definido.
+3.  Solucionar dos *issues* adicionales ya identificados.
+
+Esta decisión nos permite mantener un ritmo de trabajo sostenible mientras elevamos la calidad técnica y funcional del producto.
 
 
 ### Reunión 1
