@@ -21,35 +21,105 @@
   - [ ] Código de la app con las historias de usuario seleccionadas por el equipo para la itertación
 - [ ] Retrospectiva
 ## Estrategia de Pruebas
-- Nombre de la Aplicación:
-- Versión:
-- Descripción: 
-#### Contexto de la Estrategia de Pruebas
-- Objetivos:
 
-|Objetivo N°|Desccripción|
-|--|--|
-|||
-|||
-|||
-|||
-|||
-- Duracion de la iteración de Pruebas
-- Presupuesto de Pruebas
-  - Recursos Humanos
-  - Recursos Computacionales
-- TNT (Técnicas, Niveles y Tipos)
+### Aplicación Bajo Pruebas
+- **Nombre de la Aplicación:** Vinilos
+- **Versión:** Iteración 3.0.0
+- **Descripción:**
+    Vinilos es una aplicación móvil Android para la gestión y consulta de catálogos de música en formato vinilo. En esta tercera iteración, se completa el MVP con funcionalidades avanzadas de interacción (comentarios, asociación de álbumes a artistas) y se refuerza la calidad con una estrategia de pruebas integral.
 
-|Nivel|Tipo|Técnica|Objetivo|
-|--|--|--|--|
-||||||||
-||||||||
-||||||||
-||||||||
-||||||||
+---
 
-- Distribución de Esfuerzo
-## Artefactos de Pruebas
+### 1. Contexto de la Estrategia de Pruebas
+
+#### 1.1. Objetivos de Pruebas
+| Objetivo N° | Descripción |
+|---|---|
+| **O1** | Asegurar la funcionalidad correcta de las 8 Historias de Usuario del MVP mediante pruebas E2E manuales y automatizadas. |
+| **O2** | Garantizar la compatibilidad de la aplicación desde Android 5.0 (Lollipop, API 21) en adelante. |
+| **O3** | Validar la accesibilidad de la aplicación cumpliendo con los estándares básicos (tamaño de toque, contraste, etiquetas) verificados con Accessibility Scanner. |
+| **O4** | Analizar y optimizar el desempeño de la aplicación (CPU, Memoria, Red) en los flujos críticos de las 8 HUs. |
+| **O5** | Detectar fallos no previstos y validar la experiencia de usuario mediante pruebas exploratorias. |
+| **O6** | Mantener una pirámide de pruebas saludable: Unitarias (Lógica), Integración (Datos) y E2E (UI). |
+
+#### 1.2. Duración y Presupuesto
+- **Duración:** 2 semanas (Iteración 3).
+- **Recursos Humanos:** 4 desarrolladores/QA (2h/semana dedicadas a pruebas).
+- **Recursos Computacionales:**
+    - Emuladores Android API 21 (Lollipop) a API 36.
+    - Dispositivos físicos disponibles del equipo.
+    - Herramientas: Android Studio, Profiler, Accessibility Scanner, JUnit, Compose UI Test.
+
+#### 1.3. TNT (Técnicas, Niveles y Tipos)
+| Nivel | Tipo | Técnica | Herramienta | Objetivo |
+|---|---|---|---|---|
+| **Unitarias** | Caja Blanca | Pruebas de Lógica | JUnit 4 + MockK | Validar ViewModels y Repositories aislados. |
+| **Integración** | Caja Gris | Pruebas de Componentes | MockWebServer | Validar comunicación con API y parsing de datos. |
+| **Sistema (E2E)** | Caja Negra | Pruebas de UI Automatizadas | Compose UI Test | Validar flujos completos (Happy Paths) de las HUs. |
+| **Sistema** | Caja Negra | Pruebas Manuales | Ejecución de Escenarios | Validar usabilidad y casos borde. |
+| **Sistema** | Exploratoria | Pruebas Exploratorias | Sesiones Ad-hoc | Detectar comportamientos inesperados y validar UX. |
+| **No Funcional** | Desempeño | Profiling | Android Profiler | Medir consumo de recursos (Memoria, CPU). |
+| **No Funcional** | Accesibilidad | Auditoría Estática/Dinámica | Accessibility Scanner | Garantizar inclusión y usabilidad. |
+
+---
+
+### 2. Alcance: Historias de Usuario del MVP
+La estrategia cubre las siguientes 8 Historias de Usuario fundamentales:
+
+1.  **HU01:** Listar Álbumes
+2.  **HU02:** Detalle de Álbum
+3.  **HU03:** Listar Artistas
+4.  **HU04:** Detalle de Artista
+5.  **HU05:** Listar Coleccionistas
+6.  **HU06:** Detalle de Coleccionista
+7.  **HU09:** Comentar Álbum
+8.  **HU15:** Agregar Álbum a un Artista
+
+---
+
+### 3. Artefactos de Pruebas
+
+#### 3.1. Escenarios de Prueba Automatizados (E2E)
+Los escenarios automatizados cubren los flujos principales de las HUs implementadas. Se ejecutan exitosamente utilizando **Compose UI Test** y **JUnit**.
+
+| ID | HU | Escenario | Herramienta | Estado |
+|---|---|---|---|---|
+| E2E-HU01 | HU01 | Carga exitosa de lista de álbumes y verificación de elementos. | Compose Test | Implementado |
+| E2E-HU02 | HU02 | Navegación a detalle de álbum y verificación de tracks/info. | Compose Test | Implementado |
+| E2E-HU03 | HU03 | Carga de lista de artistas y scroll. | Compose Test | Implementado |
+| E2E-HU04 | HU04 | Navegación a detalle de artista y verificación de datos. | Compose Test | Implementado |
+| E2E-HU05 | HU05 | Carga de lista de coleccionistas. | Compose Test | Implementado |
+| E2E-HU06 | HU06 | Navegación a detalle de coleccionista. | Compose Test | Implementado |
+| E2E-HU09 | HU09 | Flujo de agregar un comentario a un álbum. | Compose Test | Implementado |
+| E2E-HU15 | HU15 | Flujo de asociación de un álbum a un artista. | Compose Test | Implementado |
+
+#### 3.2. Pruebas Manuales y Exploratorias
+Se mantiene un inventario de pruebas manuales para validar aspectos visuales y de experiencia de usuario que la automatización no captura fácilmente.
+
+| Tipo | Descripción | Cobertura |
+|---|---|---|
+| **Manual E2E** | Ejecución paso a paso de los flujos en dispositivos reales. | Todas las HUs. |
+| **Exploratoria** | Sesiones de navegación libre buscando inconsistencias, validando UX y probando flujos no contemplados. | Flujos cruzados (ej: ir de Artista a Álbum y volver), navegación entre secciones, rotación de pantalla. |
+
+#### 3.3. Revisión de Accesibilidad
+Se utiliza **Accessibility Scanner** en cada pantalla principal.
+- **Objetivo:** Identificar contrastes bajos, áreas táctiles pequeñas (<48dp) y falta de etiquetas (contentDescription).
+- **Estado:** Se han corregido los hallazgos críticos en las vistas de Listados y Detalles.
+
+#### 3.4. Análisis de Desempeño
+Se realiza perfilamiento con **Android Studio Profiler** para cada HU.
+- **Métricas Monitoreadas:**
+    - **CPU:** Verificar que no haya picos sostenidos que congelen la UI.
+    - **Memoria:** Detectar fugas (Memory Leaks) al rotar pantalla o navegar.
+    - **Red:** Verificar tamaño de payloads y tiempos de respuesta.
+- **Resultado:** La aplicación mantiene un consumo estable y libera recursos correctamente al destruir actividades/fragmentos.
+
+### 4. Compatibilidad y Soporte
+- **Soporte Legacy:** La aplicación ha sido verificada para funcionar sin errores desde **Android 5.0 (Lollipop, API 21)**.
+- **Consideraciones:** Se han manejado excepciones específicas de SSL/TLS en versiones antiguas (API 21-23) para garantizar la carga de imágenes y conexión a la API.
+
+
+---
 ## Arquitectura
 ### Modelo de Contexto
 ### Modelo de Datos
