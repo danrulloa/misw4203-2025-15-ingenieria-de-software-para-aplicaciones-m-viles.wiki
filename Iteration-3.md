@@ -114,7 +114,7 @@ https://github.com/user-attachments/assets/b4e55fab-200c-4fee-bd4e-de5b95a90aa7
 
 ### Uso de Test de accesibilidad de Google
 
-<img width="960" height="2142" alt="Screenshot_20251124-073946" src="https://github.com/user-attachments/assets/9117429d-ec75-4ef7-a1cb-0bec9ed58000" />
+<img width="240" height="535" alt="Screenshot_20251124-073946" src="https://github.com/user-attachments/assets/9117429d-ec75-4ef7-a1cb-0bec9ed58000" />
 
 Esta imagen es solo un hallazgo de los mutiples encontrados con la herramienta, si quiere hacer la revisión de todo el reporte por favor descarguelo de la siguiente ubicación: [ReporteAccesibilidad.pdf](https://github.com/user-attachments/files/23726542/ReporteAccesibilidad.pdf)
 
