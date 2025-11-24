@@ -114,11 +114,15 @@ https://github.com/user-attachments/assets/b4e55fab-200c-4fee-bd4e-de5b95a90aa7
 
 ### Uso de Test de accesibilidad de Google
 
-[ReporteAccesibilidad.pdf](https://github.com/user-attachments/files/23726542/ReporteAccesibilidad.pdf)
+<img width="960" height="2142" alt="Screenshot_20251124-073946" src="https://github.com/user-attachments/assets/9117429d-ec75-4ef7-a1cb-0bec9ed58000" />
+
+Esta imagen es solo un hallazgo de los mutiples encontrados con la herramienta, si quiere hacer la revisión de todo el reporte por favor descarguelo de la siguiente ubicación: [ReporteAccesibilidad.pdf](https://github.com/user-attachments/files/23726542/ReporteAccesibilidad.pdf)
 
 ### Uso del lector de pantalla para encontrar errores
 
-[Reporte del lector de pantalla](https://uniandes-my.sharepoint.com/:v:/g/personal/d_ulloa_uniandes_edu_co/IQBUpRTLFwt-S7N6kAok2pRcAVp1PDVV02DqZk2tGCM7OPg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=bMY5rP)
+https://github.com/user-attachments/assets/08d5cca2-d4d9-42ee-b1e8-2facfb19cca5
+
+Esta es una pequeña grabación y muestra pero para ver el video completo, lo invitamos a acceder a la siguiente ubicación: [Reporte del lector de pantalla](https://uniandes-my.sharepoint.com/:v:/g/personal/d_ulloa_uniandes_edu_co/IQBUpRTLFwt-S7N6kAok2pRcAVp1PDVV02DqZk2tGCM7OPg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=bMY5rP)
 
 
 
