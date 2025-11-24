@@ -90,6 +90,8 @@
 
 > 6.2. [Artefactos de Pruebas](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#artefactos-de-pruebas)
 
+> 6.3. [Análisis de Desempeño](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#an%C3%A1lisis-de-desempe%C3%B1o)
+
 > 6.3. [Documentos de Arquitectura](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#documentos-de-arquitectura)
 
 > 6.4. [Reporte de Accesibilidad](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#reporte-de-accesibilidad)
