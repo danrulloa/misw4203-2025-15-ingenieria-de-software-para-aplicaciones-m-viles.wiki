@@ -110,6 +110,16 @@ Se realiza perfilamiento con **Android Studio Profiler** para cada HU.
 
 https://github.com/user-attachments/assets/b4e55fab-200c-4fee-bd4e-de5b95a90aa7
 
+## Reporte de Usabilidad
+
+### Uso de Test de accesibilidad de Google
+
+[ReporteAccesibilidad.pdf](https://github.com/user-attachments/files/23726542/ReporteAccesibilidad.pdf)
+
+### Uso del lector de pantalla para encontrar errores
+
+
+
 ## Seguimiento
 
 ### Reflexión Velocidad Iteración 2
