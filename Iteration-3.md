@@ -135,8 +135,9 @@ Esta es una pequeña grabación y muestra pero para ver el video completo, lo in
 
 ### Defectos reportados
 
-https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/issues/140
-https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/issues/141
+* https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/issues/140
+* https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/issues/141
+* https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/issues/142
 
 ## Seguimiento
 
