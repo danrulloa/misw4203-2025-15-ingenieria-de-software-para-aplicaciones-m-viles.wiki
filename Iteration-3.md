@@ -118,6 +118,8 @@ https://github.com/user-attachments/assets/b4e55fab-200c-4fee-bd4e-de5b95a90aa7
 
 ### Uso del lector de pantalla para encontrar errores
 
+[Reporte del lector de pantalla](https://uniandes-my.sharepoint.com/:v:/g/personal/d_ulloa_uniandes_edu_co/IQBUpRTLFwt-S7N6kAok2pRcAVp1PDVV02DqZk2tGCM7OPg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=bMY5rP)
+
 
 
 ## Seguimiento
