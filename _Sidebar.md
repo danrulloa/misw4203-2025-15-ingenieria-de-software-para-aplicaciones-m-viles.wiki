@@ -92,7 +92,7 @@
 
 > 6.3. [Documentos de Arquitectura](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#documentos-de-arquitectura)
 
-> 6.4. [Reporte de Accesibilidad]()
+> 6.4. [Reporte de Accesibilidad](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#reporte-de-accesibilidad)
 
 > 6.5. [Diseño](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#dise%C3%B1o)
 
