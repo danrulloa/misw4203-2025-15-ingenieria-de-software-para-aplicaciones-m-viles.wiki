@@ -133,7 +133,10 @@ https://github.com/user-attachments/assets/08d5cca2-d4d9-42ee-b1e8-2facfb19cca5
 
 Esta es una pequeña grabación y muestra pero para ver el video completo, lo invitamos a acceder a la siguiente ubicación: [Reporte del lector de pantalla](https://uniandes-my.sharepoint.com/:v:/g/personal/d_ulloa_uniandes_edu_co/IQBUpRTLFwt-S7N6kAok2pRcAVp1PDVV02DqZk2tGCM7OPg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=bMY5rP)
 
+### Defectos reportados
 
+https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/issues/140
+https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/issues/141
 
 ## Seguimiento
 
