@@ -114,6 +114,13 @@ https://github.com/user-attachments/assets/b4e55fab-200c-4fee-bd4e-de5b95a90aa7
 
 ## Reporte de Accesibilidad
 
+### Análisi estático de Código
+
+A continuación encontrará los code smells detectados con el análisis estático de código usando sonar:
+
+<img width="947" height="730" alt="image (1)" src="https://github.com/user-attachments/assets/78c3a314-ffbf-4c58-b12a-4f27bffc38a8" />
+
+
 ### Uso de Test de accesibilidad de Google
 
 <img width="240" height="535" alt="Screenshot_20251124-073946" src="https://github.com/user-attachments/assets/9117429d-ec75-4ef7-a1cb-0bec9ed58000" />
