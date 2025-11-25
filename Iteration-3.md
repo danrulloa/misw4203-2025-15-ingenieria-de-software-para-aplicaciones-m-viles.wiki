@@ -100,9 +100,15 @@ Se realiza perfilamiento con **Android Studio Profiler** para cada HU.
 ---
 ## Arquitectura
 ### Modelo de Contexto
+<img width="1517" height="963" alt="ZPHDJjn048NtVOeAAr0oU94TYmW7a4840vfXMB4fsiLGed-i_Z51KQJS8KV94NAJd2HTziJ211IaMNYglrT-hxhR-p5XIDaQbJWPWbFVaF7G41nub-XByl3x-m-esnOksR7nIhrfw8OTmV71sNorE87RbDguLrK1xtVNd6xpTOuKjCXTsjNULYcts8JtLMlGoRjcN5PdDuMOnJPmebXPZ8c2KgYJ3x2A6GDxm0WvIZcGJkZM" src="https://github.com/user-attachments/assets/44564ced-f270-41a4-887a-5a36e8efd255" />
 ### Modelo de Datos
+<img width="1107" height="1243" alt="nLR1ZY8t4BttLvIuB2I2kQycaqKDKaY0HipidkRYTjSmLhhjbkqcMi58-O6SyWLxp25VmP_aIr90OxSN6Ys7A1nMwsVNytlbgfh-O2pJjYhoo0gR8ynKXhc23674h3Bmp-z_mh0iuPEGWl3kw2any3qibIfwKVGEVg0Vp9BHU9h0Cabcq8s7yKzZc2RnSDexR4SHIYB_39rXdbR5-BZe7YWwm0mSu2Li8e3lG6Jm7gPAhk3-" src="https://github.com/user-attachments/assets/841de05f-23d0-4560-ab02-8fc25388bf99" />
 ### Modelo de Componentes
+<img width="1978" height="1459" alt="fLRDJkCm4BxxAKQzb3qWxeX5f0qIaUYFMefMOZcuYK4MQHpPBeX5bVOTzZdsj8_0c-oJREpKISO9GUhsb7xVvvblHfDnBfIcKcytAT5Sfmmc8c6fW8J1M6noaR5CCmL_V_w28CyXo18fU0AtFEEf86G8Nm_v5UV6i-dDvRUR6SmNqNGSpOFhWuCH6ciXOR1IMogv601Li59C4f8LnS0Wv2eNYcl-B5m1LXEoPnupU2C0TnFA" src="https://github.com/user-attachments/assets/edf758c8-863c-4773-aa30-8023f6b1450a" />
+
 ### Modelo de Dominio
+<img width="887" height="1339" alt="lLHTQjj047xVKonwARGuq5VHEX6AeGB5CP6RKiZBMXexI_T7NQrIIWdq3Zr5pz6Rz2ILfLt90vlOK8YUD3FVp7ppCtlHM6PiAmMnt0gWLxe2eMa5z59BhhYcVt_-eabTqzjE4fgGL_JzqrzdJVEaM1HqTPCjqsoLv8lYY0if1MiQceXDA-aFGkaRogkOvbhjUa4n2J4jhE5EKUe7C1-DyChpNcj006lWajaEVRtTDc3t_sik" src="https://github.com/user-attachments/assets/50568a31-87fc-4642-8949-c7ee708e734a" />
+
 
 ## Diseño
 ### Protitopo
