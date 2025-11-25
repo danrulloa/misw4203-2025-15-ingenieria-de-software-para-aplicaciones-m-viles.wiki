@@ -179,6 +179,9 @@ https://github.com/user-attachments/assets/3e349720-ead8-4fe3-af83-e062f749b8ff
 
 ### Reunión 2
 
+https://github.com/user-attachments/assets/f7921edc-d6c4-4d66-b995-08196852c5c0
+
+
 ## Retrospectiva
 
 https://github.com/user-attachments/assets/3812ab2e-20fe-491f-bfcc-0546b088841b
