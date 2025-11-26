@@ -118,6 +118,82 @@ Se realiza perfilamiento con **Android Studio Profiler** para cada HU.
 
 https://github.com/user-attachments/assets/b4e55fab-200c-4fee-bd4e-de5b95a90aa7
 
+## Micro Optimizaciones
+En la iteración 2 habíamos quedado con un reporte de 9 codesmells. Actualmente con los nuevos desarrollos realizados durante la iteración 3, se evidenciaron nuevos, dándonos un total de 18, de los cuales 10 fueron resueltos, quedando con un total de 8. 
+Las micro-optimizaciones se basaron en remover imports sin usar, mejorar el código y eliminación de variables que tampoco estaban siendo usadas.
+Evidencias: 
+
+- iteracion 2: 
+
+<img width="1084" height="712" alt="image" src="https://github.com/user-attachments/assets/13660b43-14ea-4f0e-8944-4ae0f3ea7cd6" />
+
+- iteracion 3 (codeSmells sin resolver):  
+
+<img width="1192" height="630" alt="image" src="https://github.com/user-attachments/assets/c09b53a5-3891-4d41-b648-561334f44f1d" />
+
+Solucion: 
+- musicianApi.kt: 
+
+<img width="1012" height="118" alt="image" src="https://github.com/user-attachments/assets/8877e28d-64e1-4e5e-b08b-769d32db2b88" />
+
+<img width="750" height="603" alt="image" src="https://github.com/user-attachments/assets/7f10372d-e67c-4b1a-9427-844c45cd76b6" />
+
+<img width="793" height="630" alt="image" src="https://github.com/user-attachments/assets/227f51a9-b02e-4358-ad4a-b55ada4f311d" />
+
+- CollectorDto.kt:
+
+<img width="1004" height="102" alt="image" src="https://github.com/user-attachments/assets/d290fc1d-2729-41b8-9659-b0d48bea4f65" />
+
+<img width="607" height="541" alt="image" src="https://github.com/user-attachments/assets/653dc9c8-0768-4bc5-924f-8aa3287ad9ab" />
+
+<img width="660" height="587" alt="image" src="https://github.com/user-attachments/assets/e6db03e0-05c0-4481-96c9-3043c4dbc47e" />
+
+- viewModel.kt:
+
+<img width="1023" height="104" alt="image" src="https://github.com/user-attachments/assets/0c805bd9-326c-433d-b514-d758b3b9cbfd" />
+
+<img width="778" height="502" alt="image" src="https://github.com/user-attachments/assets/e94e9cef-52b7-4235-ba0e-b024fd5e1893" />
+
+<img width="776" height="398" alt="image" src="https://github.com/user-attachments/assets/dee4a64e-3e27-4cb2-8d9e-cab9396adb62" />
+
+- collectorDetailScreen.kt: 
+
+<img width="1014" height="105" alt="image" src="https://github.com/user-attachments/assets/3c996911-ccfc-4f40-981d-2eb17e5f7f0b" />
+
+<img width="879" height="720" alt="image" src="https://github.com/user-attachments/assets/886fe3e5-fd96-42d5-8651-864fc5bb17b2" />
+
+<img width="777" height="745" alt="image" src="https://github.com/user-attachments/assets/d72cf058-01ff-46e6-9e5d-2b742f3bfd76" />
+
+- MusicianScreen.kt:
+
+<img width="998" height="114" alt="image" src="https://github.com/user-attachments/assets/2505ef0c-9b35-466c-8408-1c8326c049c7" />
+
+<img width="1137" height="727" alt="image" src="https://github.com/user-attachments/assets/9c88bdb1-4495-4477-a32c-4b9eec8efb00" />
+
+<img width="1149" height="736" alt="image" src="https://github.com/user-attachments/assets/675203f6-b887-429e-892a-87b965405bdc" />
+
+- data_extraction_rules.xml:
+
+<img width="1005" height="104" alt="image" src="https://github.com/user-attachments/assets/94d13f5d-535c-4178-bcf6-82a6bfc2df33" />
+
+<img width="752" height="515" alt="image" src="https://github.com/user-attachments/assets/ae00e64f-7601-4693-bfa1-4cb1c1df6fc2" />
+
+<img width="816" height="553" alt="image" src="https://github.com/user-attachments/assets/8f548379-6ce7-49dc-b6b3-b7d8a172131e" />
+
+- color.xml:
+
+<img width="1180" height="517" alt="image" src="https://github.com/user-attachments/assets/1ba835c4-ae2c-44d4-a997-e66db80cbb6c" />
+
+<img width="613" height="437" alt="image" src="https://github.com/user-attachments/assets/25f21d02-6e7e-4938-9e8e-0bb3cf777f80" />
+
+<img width="513" height="384" alt="image" src="https://github.com/user-attachments/assets/06c38063-b6ba-44c5-a291-f731ebd56725" />
+
+
+- Reporte iteración 3 (codesmells solucionados):
+
+<img width="1358" height="867" alt="image" src="https://github.com/user-attachments/assets/9acb79d4-6df5-4813-8bb1-dcea69303fb9" />
+
+
 ## Análisis de Desempeño
 
 ## Reporte de Accesibilidad
