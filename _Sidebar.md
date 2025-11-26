@@ -92,12 +92,14 @@
 
 > 6.3. [Documentos de Arquitectura](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#documentos-de-arquitectura)
 
-> 6.5. [Diseño](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#dise%C3%B1o)
+> 6.4. [Diseño](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#dise%C3%B1o)
 
-> 6.3. [Análisis de Desempeño](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#an%C3%A1lisis-de-desempe%C3%B1o)
+> 6.5. [MicroOptimizaciones](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#dise%C3%B1o)
 
-> 6.4. [Reporte de Accesibilidad](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#reporte-de-accesibilidad)
+> 6.6. [Análisis de Desempeño](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#an%C3%A1lisis-de-desempe%C3%B1o)
 
-> 6.6. [Seguimiento](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#seguimiento)
+> 6.7. [Reporte de Accesibilidad](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#reporte-de-accesibilidad)
 
-> 6.7 [Retrospectiva](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#retrospectiva)
+> 6.8. [Seguimiento](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#seguimiento)
+
+> 6.9 [Retrospectiva](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#retrospectiva)
