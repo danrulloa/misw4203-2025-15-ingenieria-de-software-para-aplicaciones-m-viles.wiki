@@ -310,7 +310,7 @@ Es el mejor rendimiento general: mínima CPU, memoria estable y renderizado perf
 
 - La aplicación *Vinilos* es eficiente y estable en los tres dispositivos.
 - No se detectaron **fugas de memoria** ni bloqueos del RenderThread.
-- El flujo “Listar álbumes” mantiene un consumo mínimo de CPU y un uso constante de memoria.
+- El flujo mantiene un consumo mínimo de CPU y un uso constante de memoria.
 - El rendimiento escala correctamente según el hardware:
   - **Pixel 2:** estable y usable en gama baja/media.  
   - **Pixel 8a:** ejecución óptima y fluida.  
