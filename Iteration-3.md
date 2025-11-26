@@ -196,6 +196,128 @@ Solucion:
 
 ## Análisis de Desempeño
 
+## 1. Objetivo del Perfilamiento
+
+Evaluar el rendimiento de la aplicación Vinilos en tres dispositivos Android (Pixel 2, Pixel 8a y Pixel 9 Pro XL), midiendo consumo de CPU, memoria, actividad de hilos y fluidez de renderizado mientras se recorre el flujo completo de uso de la aplicación (navegación por listas de álbumes, detalle, coleccionistas y músicos).
+
+---
+
+## 2. Procedimiento
+
+1. Se utilizó el **Profiler de Android Studio (Electric Eel / Hedgehog)** para capturar telemetría en tiempo real.  
+2. Se seleccionó la herramienta **View Live Telemetry**, adecuada para medir CPU, memoria, threads y actividad de renderizado durante la ejecución.  
+3. La captura se inició con la opción **Now (attach to selected process)**, permitiendo monitorear el proceso en ejecución sin reiniciar la aplicación.  
+4. Se recorrió el flujo completo de uso de la aplicación, incluyendo:  
+   - Inicio de la aplicación  
+   - Navegación por **álbumes** (lista y detalle)  
+   - Navegación por **coleccionistas**  
+   - Navegación por **músicos**  
+   - Interacciones básicas dentro de cada módulo  
+5. Durante la ejecución se registraron los gráficos de:  
+   - **CPU**  
+   - **Hilos (Threads)**  
+   - **Memoria** (Java/Kotlin, Native, Code, Graphics y Others)  
+   - **Actividad del RenderThread** y recomposición de UI en Jetpack Compose  
+6. Finalmente, se compararon los resultados obtenidos entre los tres dispositivos, manteniendo condiciones similares de flujo y duración.
+
+---
+
+# 3. Perfilamiento por Dispositivo
+
+---
+
+## 3.1 Pixel 2 – Resultados
+<img width="1437" height="501" alt="pixel2" src="https://github.com/user-attachments/assets/145b8ee6-ee65-4da9-ba14-01ef2cd5ef7d" />
+
+### CPU
+- CPU promedio: **1% – 3%**  
+- Picos moderados durante la carga inicial.  
+- Threads activos: **~68**
+
+### Memoria
+- Uso total: **150–165 MB**  
+- GC visible alrededor del minuto 5.  
+- No se observa crecimiento progresivo → **sin leaks**.
+
+### Renderizado
+- RenderThread tuvo actividad intermitente normal.  
+- UI fluida con pequeñas recomposiciones iniciales.
+
+### Conclusión Pixel 2
+El dispositivo maneja adecuadamente la carga, aunque se notan más picos de CPU y GC por su hardware limitado. El flujo sigue siendo estable y usable.
+
+---
+
+## 3.2 Pixel 8a – Resultados
+<img width="1437" height="575" alt="pixel8a" src="https://github.com/user-attachments/assets/06bb8fa4-5d7e-4a99-b122-121d54d568bb" />
+
+### CPU
+- CPU promedio: **0% – 3%**  
+- Picos muy pequeños.  
+- Threads: **~65**
+
+### Memoria
+- Total aproximado: **149 MB**  
+- GC casi imperceptible.  
+- Estabilidad sólida → sin incrementos de memoria.
+
+### Renderizado
+- Composición fluida y sin bloqueos.  
+- Mejor respuesta que Pixel 2 por hardware moderno.
+
+### Conclusión Pixel 8a
+Excelente rendimiento. La app usa muy pocos recursos y mantiene completa estabilidad.
+
+---
+
+## 3.3 Pixel 9 Pro XL – Resultados
+<img width="1437" height="625" alt="pixel9proXL" src="https://github.com/user-attachments/assets/32236411-c027-40a5-bebe-81f549513645" />
+
+
+### CPU
+- CPU promedio: **0% – 2%**  
+- Picos mínimos, los más bajos entre los dispositivos.  
+- Threads: **65–72**
+
+### Memoria
+- Total aproximado: **148 MB**  
+- Distribución estable entre Java, Native y Code.  
+- Sin indicios de fugas.
+
+### Renderizado
+- RenderThread casi sin carga visible.  
+- La UI es instantánea.
+
+### Conclusión Pixel 9 Pro XL
+Es el mejor rendimiento general: mínima CPU, memoria estable y renderizado perfecto.
+
+---
+
+# 4. Comparación Global entre Dispositivos
+
+| Métrica | Pixel 2 | Pixel 8a | Pixel 9 Pro XL |
+|--------|---------|-----------|----------------|
+| **CPU Promedio** | 1–3% | 0–3% | **0–2%** |
+| **Picos de CPU** | Moderados | Bajos | Muy bajos |
+| **Memoria Total** | 150–165 MB | ~149 MB | ~148 MB |
+| **GC Visible** | Sí | Casi no | No |
+| **Hilos Activos** | ~68 | ~65 | ~65–72 |
+| **Fluidez UI** | Buena | Muy buena | Excelente |
+
+---
+
+# 5. Conclusiones Generales
+
+- La aplicación *Vinilos* es eficiente y estable en los tres dispositivos.
+- No se detectaron **fugas de memoria** ni bloqueos del RenderThread.
+- El flujo “Listar álbumes” mantiene un consumo mínimo de CPU y un uso constante de memoria.
+- El rendimiento escala correctamente según el hardware:
+  - **Pixel 2:** estable y usable en gama baja/media.  
+  - **Pixel 8a:** ejecución óptima y fluida.  
+  - **Pixel 9 Pro XL:** rendimiento sobresaliente.
+
+En términos de desempeño, la aplicación está bien optimizada y apta para funcionar en dispositivos variados, incluyendo hardware antiguo.
+
 ## Reporte de Accesibilidad
 
 ### Análisi estático de Código
