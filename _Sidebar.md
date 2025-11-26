@@ -94,7 +94,7 @@
 
 > 6.4. [Diseño](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#dise%C3%B1o)
 
-> 6.5. [MicroOptimizaciones](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#dise%C3%B1o)
+> 6.5. [MicroOptimizaciones](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#micro-optimizaciones)
 
 > 6.6. [Análisis de Desempeño](https://github.com/danrulloa/misw4203-2025-15-ingenieria-de-software-para-aplicaciones-m-viles/wiki/Iteration-3#an%C3%A1lisis-de-desempe%C3%B1o)
 
